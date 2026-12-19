@@ -1,0 +1,200 @@
+{
+  "298Fl": {
+    "x": 0.93469,
+    "a_MeV": -38.99,
+    "models": {
+      "Bohr-Mottelson (1969)": {
+        "S_MeV": 9.59,
+        "barriers": {
+          "bs_0.25": {
+            "B_f_MeV": 10.808,
+            "beta_star": 0.25,
+            "kappa": "inf"
+          },
+          "bs_0.30": {
+            "B_f_MeV": 11.345,
+            "beta_star": 0.3,
+            "kappa": "inf"
+          },
+          "bs_0.35": {
+            "B_f_MeV": 11.978,
+            "beta_star": 0.35,
+            "kappa": "inf"
+          }
+        }
+      },
+      "Universal (Cwiok 1987)": {
+        "S_MeV": 4.485,
+        "barriers": {
+          "bs_0.25": {
+            "B_f_MeV": 5.704,
+            "beta_star": 0.25,
+            "kappa": "inf"
+          },
+          "bs_0.30": {
+            "B_f_MeV": 6.24,
+            "beta_star": 0.3,
+            "kappa": "inf"
+          },
+          "bs_0.35": {
+            "B_f_MeV": 6.874,
+            "beta_star": 0.35,
+            "kappa": "inf"
+          }
+        }
+      },
+      "Blomqvist-Wahlborn (1960)": {
+        "S_MeV": 9.658,
+        "barriers": {
+          "bs_0.25": {
+            "B_f_MeV": 10.876,
+            "beta_star": 0.25,
+            "kappa": "inf"
+          },
+          "bs_0.30": {
+            "B_f_MeV": 11.412,
+            "beta_star": 0.3,
+            "kappa": "inf"
+          },
+          "bs_0.35": {
+            "B_f_MeV": 12.046,
+            "beta_star": 0.35,
+            "kappa": "inf"
+          }
+        }
+      }
+    }
+  },
+  "304_120": {
+    "x": 0.9938,
+    "a_MeV": -3.833,
+    "models": {
+      "Bohr-Mottelson (1969)": {
+        "S_MeV": 9.014,
+        "barriers": {
+          "bs_0.25": {
+            "B_f_MeV": 9.134,
+            "beta_star": 0.25,
+            "kappa": "inf"
+          },
+          "bs_0.30": {
+            "B_f_MeV": 9.186,
+            "beta_star": 0.3,
+            "kappa": "inf"
+          },
+          "bs_0.35": {
+            "B_f_MeV": 9.249,
+            "beta_star": 0.35,
+            "kappa": "inf"
+          }
+        }
+      },
+      "Universal (Cwiok 1987)": {
+        "S_MeV": 4.911,
+        "barriers": {
+          "bs_0.25": {
+            "B_f_MeV": 5.03,
+            "beta_star": 0.25,
+            "kappa": "inf"
+          },
+          "bs_0.30": {
+            "B_f_MeV": 5.083,
+            "beta_star": 0.3,
+            "kappa": "inf"
+          },
+          "bs_0.35": {
+            "B_f_MeV": 5.145,
+            "beta_star": 0.35,
+            "kappa": "inf"
+          }
+        }
+      },
+      "Blomqvist-Wahlborn (1960)": {
+        "S_MeV": 8.951,
+        "barriers": {
+          "bs_0.25": {
+            "B_f_MeV": 9.071,
+            "beta_star": 0.25,
+            "kappa": "inf"
+          },
+          "bs_0.30": {
+            "B_f_MeV": 9.124,
+            "beta_star": 0.3,
+            "kappa": "inf"
+          },
+          "bs_0.35": {
+            "B_f_MeV": 9.186,
+            "beta_star": 0.35,
+            "kappa": "inf"
+          }
+        }
+      }
+    }
+  },
+  "310_126": {
+    "x": 1.05534,
+    "a_MeV": 35.28,
+    "models": {
+      "Bohr-Mottelson (1969)": {
+        "S_MeV": 4.531,
+        "barriers": {
+          "bs_0.25": {
+            "B_f_MeV": 3.496,
+            "beta_star": 0.2343,
+            "kappa": 8.22
+          },
+          "bs_0.30": {
+            "B_f_MeV": 3.083,
+            "beta_star": 0.2725,
+            "kappa": 5.708
+          },
+          "bs_0.35": {
+            "B_f_MeV": 2.628,
+            "beta_star": 0.3054,
+            "kappa": 4.194
+          }
+        }
+      },
+      "Universal (Cwiok 1987)": {
+        "S_MeV": 1.77,
+        "barriers": {
+          "bs_0.25": {
+            "B_f_MeV": 0.839,
+            "beta_star": 0.2074,
+            "kappa": 3.211
+          },
+          "bs_0.30": {
+            "B_f_MeV": 0.538,
+            "beta_star": 0.2228,
+            "kappa": 2.23
+          },
+          "bs_0.35": {
+            "B_f_MeV": 0.269,
+            "beta_star": 0.2184,
+            "kappa": 1.638
+          }
+        }
+      },
+      "Blomqvist-Wahlborn (1960)": {
+        "S_MeV": 4.783,
+        "barriers": {
+          "bs_0.25": {
+            "B_f_MeV": 3.744,
+            "beta_star": 0.2352,
+            "kappa": 8.677
+          },
+          "bs_0.30": {
+            "B_f_MeV": 3.327,
+            "beta_star": 0.274,
+            "kappa": 6.026
+          },
+          "bs_0.35": {
+            "B_f_MeV": 2.866,
+            "beta_star": 0.3079,
+            "kappa": 4.427
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "beam_50Ti_244Pu": {
+    "n_total": 3000,
+    "n_survived": 3000,
+    "E0_MeV": 285.0,
+    "dE_Ti_mean_MeV": 15.526,
+    "dE_Ti_std_MeV": 0.423,
+    "E_mid_mean_MeV": 266.943,
+    "E_mid_std_MeV": 0.456,
+    "dE_target_mean_MeV": 5.063,
+    "E_exit_mean_MeV": 264.411,
+    "E_after_He_mean_MeV": 264.396,
+    "E_cm_mid_mean_MeV": 221.596,
+    "E_cm_mid_std_MeV": 0.378,
+    "E_star_mid_mean_MeV": 41.826,
+    "E_star_mid_std_MeV": 0.378,
+    "theta_exit_mean_deg": 0.218,
+    "theta_exit_std_deg": 0.141
+  },
+  "beam_50Ti_249Cf": {
+    "n_total": 3000,
+    "n_survived": 3000,
+    "E0_MeV": 300.0,
+    "dE_Ti_mean_MeV": 15.106,
+    "dE_Ti_std_MeV": 0.426,
+    "E_mid_mean_MeV": 282.534,
+    "E_mid_std_MeV": 0.462,
+    "dE_target_mean_MeV": 4.718,
+    "E_exit_mean_MeV": 280.176,
+    "E_after_He_mean_MeV": 280.162,
+    "E_cm_mid_mean_MeV": 235.343,
+    "E_cm_mid_std_MeV": 0.385,
+    "E_star_mid_mean_MeV": 38.433,
+    "E_star_mid_std_MeV": 0.385,
+    "theta_exit_mean_deg": 0.205,
+    "theta_exit_std_deg": 0.131
+  },
+  "recoil_296_120": {
+    "n_total": 3000,
+    "n_stopped": 3000,
+    "depth_mean_um": 5.969,
+    "depth_std_um": 0.761,
+    "lateral_mean_um": 25.138,
+    "E_dep_Si_mean_MeV": 48.28
+  },
+  "alpha_11p4MeV_dssd": {
+    "n_total": 20000,
+    "full_peak_pct": 52.78,
+    "box_recon_pct": 40.815,
+    "total_eff_pct": 93.595,
+    "missed_pct": 6.405,
+    "full_peak_mean_MeV": 11.4,
+    "full_peak_std_MeV": 0.001
+  },
+  "calib_241Am": {
+    "n_total": 5000,
+    "n_in_5p3_5p6_peak": 1230,
+    "peak_mean_MeV": 5.5768,
+    "peak_std_MeV": 0.022
+  }
+}

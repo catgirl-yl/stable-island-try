@@ -1,0 +1,42 @@
+'IslandOfStability.eightLS_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.eightLS_antialigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.spin_orbit_splitting_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.spin_orbit_gap_strictly_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.degeneracy_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.spin_orbit_center_of_gravity_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.hoSubshellSum_eq_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.hoCumulative_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.ho_magic_numbers' does not depend on any axioms
+'IslandOfStability.soEffectiveShellSize_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.magicSeq_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.magicSeq_step_eq_effective_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.exact_classical_and_superheavy_magic_numbers' does not depend on any axioms
+'IslandOfStability.proton_subshell_Z114' does not depend on any axioms
+'IslandOfStability.proton_subshell_Z120' does not depend on any axioms
+'IslandOfStability.proton_subshell_Z126' does not depend on any axioms
+'IslandOfStability.proton_subshell_Z164' does not depend on any axioms
+'IslandOfStability.remaining_Z164_to_184' does not depend on any axioms
+'IslandOfStability.intruder_inversion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.intruder_persists_to_higher_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.bohr_wheeler_instability_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.bohr_wheeler_no_macroscopic_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.periodic_table_macroscopic_termination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.island_of_stability_barrier_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.barrier_strictly_monotone_in_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.mutual_suppression_lowers_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.no_peak_when_suppression_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.wkb_action_sq_strictly_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.delta_from_zero_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.exact_sos_peak_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.barrier_global_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.barrier_peak_attained_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.island_phase_strict_well' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.saddle_strictly_inside_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.dissolved_phase_no_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.barrier_strictly_monotone_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.finite_termination_with_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.lagrange_overlap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.density_mismatch_strictly_suppresses_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BarrierPhaseTransition.density_matched_attains_max_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]

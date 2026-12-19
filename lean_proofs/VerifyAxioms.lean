@@ -1,0 +1,44 @@
+import IslandOfStability
+import BarrierPhaseTransition
+
+#print axioms IslandOfStability.eightLS_aligned
+#print axioms IslandOfStability.eightLS_antialigned
+#print axioms IslandOfStability.spin_orbit_splitting_gap
+#print axioms IslandOfStability.spin_orbit_gap_strictly_increasing
+#print axioms IslandOfStability.degeneracy_conservation
+#print axioms IslandOfStability.spin_orbit_center_of_gravity_zero
+#print axioms IslandOfStability.hoSubshellSum_eq_formula
+#print axioms IslandOfStability.hoCumulative_closed_form
+#print axioms IslandOfStability.ho_magic_numbers
+#print axioms IslandOfStability.soEffectiveShellSize_formula
+#print axioms IslandOfStability.magicSeq_closed_form
+#print axioms IslandOfStability.magicSeq_step_eq_effective_shell
+#print axioms IslandOfStability.exact_classical_and_superheavy_magic_numbers
+#print axioms IslandOfStability.proton_subshell_Z114
+#print axioms IslandOfStability.proton_subshell_Z120
+#print axioms IslandOfStability.proton_subshell_Z126
+#print axioms IslandOfStability.proton_subshell_Z164
+#print axioms IslandOfStability.remaining_Z164_to_184
+#print axioms IslandOfStability.intruder_inversion_iff
+#print axioms IslandOfStability.intruder_persists_to_higher_shells
+#print axioms IslandOfStability.bohr_wheeler_instability_iff
+#print axioms IslandOfStability.bohr_wheeler_no_macroscopic_barrier
+#print axioms IslandOfStability.periodic_table_macroscopic_termination
+#print axioms IslandOfStability.island_of_stability_barrier_exists
+#print axioms IslandOfStability.barrier_strictly_monotone_in_shell
+#print axioms IslandOfStability.mutual_suppression_lowers_barrier
+#print axioms IslandOfStability.no_peak_when_suppression_dominates
+#print axioms IslandOfStability.wkb_action_sq_strictly_monotone
+
+#print axioms BarrierPhaseTransition.delta_from_zero_factor
+#print axioms BarrierPhaseTransition.exact_sos_peak_identity
+#print axioms BarrierPhaseTransition.barrier_global_upper_bound
+#print axioms BarrierPhaseTransition.barrier_peak_attained_iff
+#print axioms BarrierPhaseTransition.island_phase_strict_well
+#print axioms BarrierPhaseTransition.saddle_strictly_inside_domain
+#print axioms BarrierPhaseTransition.dissolved_phase_no_barrier
+#print axioms BarrierPhaseTransition.barrier_strictly_monotone_exact
+#print axioms BarrierPhaseTransition.finite_termination_with_shells
+#print axioms BarrierPhaseTransition.lagrange_overlap_identity
+#print axioms BarrierPhaseTransition.density_mismatch_strictly_suppresses_overlap
+#print axioms BarrierPhaseTransition.density_matched_attains_max_overlap

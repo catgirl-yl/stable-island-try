@@ -1,0 +1,1634 @@
+{
+  "magic_number_verification_208Pb": {
+    "Bohr-Mottelson (1969)": {
+      "proton_top_gaps": [
+        {
+          "number": 8,
+          "gap_MeV": 3.75047,
+          "below": "1p_1/2",
+          "above": "1d_5/2",
+          "e_below": -28.81693,
+          "e_above": -25.06646
+        },
+        {
+          "number": 2,
+          "gap_MeV": 3.3108,
+          "below": "1s_1/2",
+          "above": "1p_3/2",
+          "e_below": -32.58937,
+          "e_above": -29.27858
+        },
+        {
+          "number": 82,
+          "gap_MeV": 3.15578,
+          "below": "3s_1/2",
+          "above": "1h_9/2",
+          "e_below": -7.26899,
+          "e_above": -4.11321
+        },
+        {
+          "number": 50,
+          "gap_MeV": 3.06228,
+          "below": "1g_9/2",
+          "above": "1g_7/2",
+          "e_below": -14.59834,
+          "e_above": -11.53607
+        },
+        {
+          "number": 126,
+          "gap_MeV": 2.89253,
+          "below": "3p_1/2",
+          "above": "1i_11/2",
+          "e_below": 1.08239,
+          "e_above": 3.97492
+        },
+        {
+          "number": 184,
+          "gap_MeV": 2.58709,
+          "below": "3d_3/2",
+          "above": "2h_11/2",
+          "e_below": 8.46359,
+          "e_above": 11.05068
+        },
+        {
+          "number": 34,
+          "gap_MeV": 2.26051,
+          "below": "1f_5/2",
+          "above": "2p_3/2",
+          "e_below": -18.19532,
+          "e_above": -15.93482
+        },
+        {
+          "number": 164,
+          "gap_MeV": 2.08834,
+          "below": "1j_15/2",
+          "above": "3d_5/2",
+          "e_below": 4.885,
+          "e_above": 6.97335
+        }
+      ],
+      "neutron_top_gaps": [
+        {
+          "number": 82,
+          "gap_MeV": 4.57773,
+          "below": "1h_11/2",
+          "above": "1h_9/2",
+          "e_below": -15.16163,
+          "e_above": -10.5839
+        },
+        {
+          "number": 8,
+          "gap_MeV": 4.07255,
+          "below": "1p_1/2",
+          "above": "1d_5/2",
+          "e_below": -35.71969,
+          "e_above": -31.64714
+        },
+        {
+          "number": 266,
+          "gap_MeV": 4.01802,
+          "below": "2i_13/2",
+          "above": "1l_19/2",
+          "e_below": 7.48001,
+          "e_above": 11.49804
+        },
+        {
+          "number": 2,
+          "gap_MeV": 3.82141,
+          "below": "1s_1/2",
+          "above": "1p_3/2",
+          "e_below": -39.95771,
+          "e_above": -36.13631
+        },
+        {
+          "number": 126,
+          "gap_MeV": 3.27391,
+          "below": "3p_1/2",
+          "above": "2g_9/2",
+          "e_below": -7.20749,
+          "e_above": -3.93357
+        },
+        {
+          "number": 50,
+          "gap_MeV": 3.12739,
+          "below": "1g_9/2",
+          "above": "1g_7/2",
+          "e_below": -21.08754,
+          "e_above": -17.96015
+        },
+        {
+          "number": 20,
+          "gap_MeV": 2.87319,
+          "below": "2s_1/2",
+          "above": "1f_7/2",
+          "e_below": -29.47676,
+          "e_above": -26.60357
+        },
+        {
+          "number": 184,
+          "gap_MeV": 2.75364,
+          "below": "2g_7/2",
+          "above": "2h_11/2",
+          "e_below": -0.4945,
+          "e_above": 2.25914
+        }
+      ],
+      "proton_dE_shell_MeV": -5.9929,
+      "neutron_dE_shell_MeV": -10.8004
+    },
+    "Universal (Cwiok 1987)": {
+      "proton_top_gaps": [
+        {
+          "number": 8,
+          "gap_MeV": 3.90045,
+          "below": "1p_1/2",
+          "above": "1d_5/2",
+          "e_below": -29.42765,
+          "e_above": -25.52719
+        },
+        {
+          "number": 2,
+          "gap_MeV": 3.38398,
+          "below": "1s_1/2",
+          "above": "1p_3/2",
+          "e_below": -33.1994,
+          "e_above": -29.81543
+        },
+        {
+          "number": 82,
+          "gap_MeV": 3.0624,
+          "below": "3s_1/2",
+          "above": "1h_9/2",
+          "e_below": -7.93644,
+          "e_above": -4.87404
+        },
+        {
+          "number": 126,
+          "gap_MeV": 2.77446,
+          "below": "3p_1/2",
+          "above": "1i_11/2",
+          "e_below": 0.38183,
+          "e_above": 3.1563
+        },
+        {
+          "number": 50,
+          "gap_MeV": 2.68608,
+          "below": "1g_9/2",
+          "above": "1g_7/2",
+          "e_below": -14.92404,
+          "e_above": -12.23796
+        },
+        {
+          "number": 34,
+          "gap_MeV": 2.33417,
+          "below": "1f_5/2",
+          "above": "2p_3/2",
+          "e_below": -18.84819,
+          "e_above": -16.51402
+        },
+        {
+          "number": 58,
+          "gap_MeV": 2.16479,
+          "below": "1g_7/2",
+          "above": "2d_5/2",
+          "e_below": -12.23796,
+          "e_above": -10.07317
+        },
+        {
+          "number": 20,
+          "gap_MeV": 2.10747,
+          "below": "2s_1/2",
+          "above": "1f_7/2",
+          "e_below": -22.62937,
+          "e_above": -20.5219
+        }
+      ],
+      "neutron_top_gaps": [
+        {
+          "number": 82,
+          "gap_MeV": 4.11959,
+          "below": "3s_1/2",
+          "above": "2f_7/2",
+          "e_below": -14.69919,
+          "e_above": -10.5796
+        },
+        {
+          "number": 50,
+          "gap_MeV": 3.45948,
+          "below": "1g_9/2",
+          "above": "1g_7/2",
+          "e_below": -20.39725,
+          "e_above": -16.93777
+        },
+        {
+          "number": 8,
+          "gap_MeV": 3.45831,
+          "below": "1p_1/2",
+          "above": "1d_5/2",
+          "e_below": -33.1102,
+          "e_above": -29.65188
+        },
+        {
+          "number": 2,
+          "gap_MeV": 3.37005,
+          "below": "1s_1/2",
+          "above": "1p_3/2",
+          "e_below": -36.96235,
+          "e_above": -33.5923
+        },
+        {
+          "number": 126,
+          "gap_MeV": 2.77707,
+          "below": "3p_1/2",
+          "above": "2g_9/2",
+          "e_below": -7.38724,
+          "e_above": -4.61017
+        },
+        {
+          "number": 20,
+          "gap_MeV": 2.35355,
+          "below": "2s_1/2",
+          "above": "1f_7/2",
+          "e_below": -27.58717,
+          "e_above": -25.23363
+        },
+        {
+          "number": 184,
+          "gap_MeV": 2.33797,
+          "below": "3d_3/2",
+          "above": "2h_11/2",
+          "e_below": -1.14452,
+          "e_above": 1.19345
+        },
+        {
+          "number": 258,
+          "gap_MeV": 2.29234,
+          "below": "2i_13/2",
+          "above": "1l_19/2",
+          "e_below": 6.58212,
+          "e_above": 8.87446
+        }
+      ],
+      "proton_dE_shell_MeV": -5.3156,
+      "neutron_dE_shell_MeV": -9.4885
+    },
+    "Blomqvist-Wahlborn (1960)": {
+      "proton_top_gaps": [
+        {
+          "number": 8,
+          "gap_MeV": 3.73865,
+          "below": "1p_1/2",
+          "above": "1d_5/2",
+          "e_below": -28.81231,
+          "e_above": -25.07366
+        },
+        {
+          "number": 2,
+          "gap_MeV": 3.30826,
+          "below": "1s_1/2",
+          "above": "1p_3/2",
+          "e_below": -32.58937,
+          "e_above": -29.28111
+        },
+        {
+          "number": 82,
+          "gap_MeV": 3.19056,
+          "below": "3s_1/2",
+          "above": "1h_9/2",
+          "e_below": -7.26899,
+          "e_above": -4.07843
+        },
+        {
+          "number": 50,
+          "gap_MeV": 3.11006,
+          "below": "1g_9/2",
+          "above": "1g_7/2",
+          "e_below": -14.6216,
+          "e_above": -11.51154
+        },
+        {
+          "number": 126,
+          "gap_MeV": 2.92867,
+          "below": "3p_1/2",
+          "above": "1i_11/2",
+          "e_below": 1.09302,
+          "e_above": 4.02169
+        },
+        {
+          "number": 184,
+          "gap_MeV": 2.55562,
+          "below": "3d_3/2",
+          "above": "2h_11/2",
+          "e_below": 8.47548,
+          "e_above": 11.0311
+        },
+        {
+          "number": 34,
+          "gap_MeV": 2.24022,
+          "below": "1f_5/2",
+          "above": "2p_3/2",
+          "e_below": -18.17923,
+          "e_above": -15.93901
+        },
+        {
+          "number": 164,
+          "gap_MeV": 2.139,
+          "below": "1j_15/2",
+          "above": "3d_5/2",
+          "e_below": 4.82456,
+          "e_above": 6.96355
+        }
+      ],
+      "neutron_top_gaps": [
+        {
+          "number": 82,
+          "gap_MeV": 4.62832,
+          "below": "3s_1/2",
+          "above": "1h_9/2",
+          "e_below": -15.17643,
+          "e_above": -10.54811
+        },
+        {
+          "number": 8,
+          "gap_MeV": 4.06142,
+          "below": "1p_1/2",
+          "above": "1d_5/2",
+          "e_below": -35.71554,
+          "e_above": -31.65412
+        },
+        {
+          "number": 266,
+          "gap_MeV": 3.95418,
+          "below": "2i_13/2",
+          "above": "1l_19/2",
+          "e_below": 7.46575,
+          "e_above": 11.41993
+        },
+        {
+          "number": 2,
+          "gap_MeV": 3.81911,
+          "below": "1s_1/2",
+          "above": "1p_3/2",
+          "e_below": -39.95771,
+          "e_above": -36.1386
+        },
+        {
+          "number": 126,
+          "gap_MeV": 3.23935,
+          "below": "3p_1/2",
+          "above": "2g_9/2",
+          "e_below": -7.19664,
+          "e_above": -3.95728
+        },
+        {
+          "number": 50,
+          "gap_MeV": 3.17616,
+          "below": "1g_9/2",
+          "above": "1g_7/2",
+          "e_below": -21.11144,
+          "e_above": -17.93528
+        },
+        {
+          "number": 20,
+          "gap_MeV": 2.85897,
+          "below": "2s_1/2",
+          "above": "1f_7/2",
+          "e_below": -29.47676,
+          "e_above": -26.61779
+        },
+        {
+          "number": 184,
+          "gap_MeV": 2.69906,
+          "below": "2g_7/2",
+          "above": "2h_11/2",
+          "e_below": -0.46441,
+          "e_above": 2.23465
+        }
+      ],
+      "proton_dE_shell_MeV": -6.0869,
+      "neutron_dE_shell_MeV": -10.7751
+    }
+  },
+  "she_shell_gaps": {
+    "298Fl": {
+      "Bohr-Mottelson (1969)": {
+        "Z_gap_114": 1.84966,
+        "Z_gap_120": 0.95325,
+        "Z_gap_126": 0.50473,
+        "N_gap_184": 2.06003,
+        "proton_dE_shell_MeV": -2.4324,
+        "neutron_dE_shell_MeV": -7.1576,
+        "total_dE_shell_MeV": -9.59,
+        "proton_rms_fm": 6.2466,
+        "neutron_rms_fm": 6.4912,
+        "proton_rho0_fm3": 0.04835,
+        "neutron_rho0_fm3": 0.09459,
+        "proton_top_gaps": [
+          {
+            "number": 228,
+            "gap_MeV": 3.27081,
+            "below": "2h_11/2",
+            "above": "3f_7/2",
+            "e_below": 7.38796,
+            "e_above": 10.65877
+          },
+          {
+            "number": 8,
+            "gap_MeV": 2.90138,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -26.6661,
+            "e_above": -23.76472
+          },
+          {
+            "number": 58,
+            "gap_MeV": 2.74447,
+            "below": "1g_7/2",
+            "above": "2d_5/2",
+            "e_below": -13.25292,
+            "e_above": -10.50845
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.69076,
+            "below": "2g_9/2",
+            "above": "2g_7/2",
+            "e_below": 1.19434,
+            "e_above": 3.8851
+          },
+          {
+            "number": 34,
+            "gap_MeV": 2.64718,
+            "below": "1f_5/2",
+            "above": "2p_3/2",
+            "e_below": -18.5124,
+            "e_above": -15.86523
+          },
+          {
+            "number": 2,
+            "gap_MeV": 2.39009,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -29.38524,
+            "e_above": -26.99515
+          }
+        ],
+        "neutron_top_gaps": [
+          {
+            "number": 8,
+            "gap_MeV": 3.38663,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -36.74884,
+            "e_above": -33.36222
+          },
+          {
+            "number": 2,
+            "gap_MeV": 3.06201,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -40.0746,
+            "e_above": -37.01259
+          },
+          {
+            "number": 82,
+            "gap_MeV": 2.95758,
+            "below": "3s_1/2",
+            "above": "1h_9/2",
+            "e_below": -19.43877,
+            "e_above": -16.48119
+          },
+          {
+            "number": 126,
+            "gap_MeV": 2.45129,
+            "below": "3p_1/2",
+            "above": "1i_11/2",
+            "e_below": -12.35299,
+            "e_above": -9.90169
+          },
+          {
+            "number": 20,
+            "gap_MeV": 2.3712,
+            "below": "2s_1/2",
+            "above": "1f_7/2",
+            "e_below": -31.58119,
+            "e_above": -29.20999
+          },
+          {
+            "number": 50,
+            "gap_MeV": 2.11193,
+            "below": "1g_9/2",
+            "above": "1g_7/2",
+            "e_below": -24.61986,
+            "e_above": -22.50794
+          }
+        ]
+      },
+      "Universal (Cwiok 1987)": {
+        "Z_gap_114": 1.54739,
+        "Z_gap_120": 1.00674,
+        "Z_gap_126": 0.3896,
+        "N_gap_184": 1.62732,
+        "proton_dE_shell_MeV": -0.3319,
+        "neutron_dE_shell_MeV": -4.1535,
+        "total_dE_shell_MeV": -4.4854,
+        "proton_rms_fm": 6.2492,
+        "neutron_rms_fm": 6.8417,
+        "proton_rho0_fm3": 0.04856,
+        "neutron_rho0_fm3": 0.08111,
+        "proton_top_gaps": [
+          {
+            "number": 228,
+            "gap_MeV": 3.10272,
+            "below": "1k_17/2",
+            "above": "3f_7/2",
+            "e_below": 6.57116,
+            "e_above": 9.67388
+          },
+          {
+            "number": 8,
+            "gap_MeV": 3.03816,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -27.52648,
+            "e_above": -24.48833
+          },
+          {
+            "number": 58,
+            "gap_MeV": 2.87508,
+            "below": "1g_7/2",
+            "above": "2d_5/2",
+            "e_below": -14.18186,
+            "e_above": -11.30678
+          },
+          {
+            "number": 34,
+            "gap_MeV": 2.72184,
+            "below": "1f_5/2",
+            "above": "2p_3/2",
+            "e_below": -19.40191,
+            "e_above": -16.68007
+          },
+          {
+            "number": 92,
+            "gap_MeV": 2.68119,
+            "below": "1h_9/2",
+            "above": "2f_7/2",
+            "e_below": -8.2861,
+            "e_above": -5.60491
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.52407,
+            "below": "1j_15/2",
+            "above": "2g_7/2",
+            "e_below": 0.39733,
+            "e_above": 2.9214
+          }
+        ],
+        "neutron_top_gaps": [
+          {
+            "number": 82,
+            "gap_MeV": 2.97947,
+            "below": "3s_1/2",
+            "above": "1h_9/2",
+            "e_below": -18.30262,
+            "e_above": -15.32315
+          },
+          {
+            "number": 8,
+            "gap_MeV": 2.88075,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -33.74867,
+            "e_above": -30.86793
+          },
+          {
+            "number": 2,
+            "gap_MeV": 2.69616,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -36.76107,
+            "e_above": -34.06491
+          },
+          {
+            "number": 50,
+            "gap_MeV": 2.42735,
+            "below": "1g_9/2",
+            "above": "1g_7/2",
+            "e_below": -23.24211,
+            "e_above": -20.81476
+          },
+          {
+            "number": 126,
+            "gap_MeV": 2.36996,
+            "below": "3p_1/2",
+            "above": "2g_9/2",
+            "e_below": -11.85316,
+            "e_above": -9.4832
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.17141,
+            "below": "1j_15/2",
+            "above": "3d_5/2",
+            "e_below": -9.26434,
+            "e_above": -7.09293
+          }
+        ]
+      },
+      "Blomqvist-Wahlborn (1960)": {
+        "Z_gap_114": 1.8786,
+        "Z_gap_120": 0.933,
+        "Z_gap_126": 0.52924,
+        "N_gap_184": 2.02129,
+        "proton_dE_shell_MeV": -2.6467,
+        "neutron_dE_shell_MeV": -7.011,
+        "total_dE_shell_MeV": -9.6577,
+        "proton_rms_fm": 6.2471,
+        "neutron_rms_fm": 6.4915,
+        "proton_rho0_fm3": 0.04835,
+        "neutron_rho0_fm3": 0.09459,
+        "proton_top_gaps": [
+          {
+            "number": 228,
+            "gap_MeV": 3.28384,
+            "below": "2h_11/2",
+            "above": "3f_7/2",
+            "e_below": 7.3627,
+            "e_above": 10.64654
+          },
+          {
+            "number": 8,
+            "gap_MeV": 2.89303,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -26.66281,
+            "e_above": -23.76978
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.73289,
+            "below": "2g_9/2",
+            "above": "2g_7/2",
+            "e_below": 1.17544,
+            "e_above": 3.90833
+          },
+          {
+            "number": 58,
+            "gap_MeV": 2.7203,
+            "below": "1g_7/2",
+            "above": "2d_5/2",
+            "e_below": -13.23598,
+            "e_above": -10.51568
+          },
+          {
+            "number": 34,
+            "gap_MeV": 2.63312,
+            "below": "1f_5/2",
+            "above": "2p_3/2",
+            "e_below": -18.50127,
+            "e_above": -15.86815
+          },
+          {
+            "number": 2,
+            "gap_MeV": 2.38828,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -29.38524,
+            "e_above": -26.99696
+          }
+        ],
+        "neutron_top_gaps": [
+          {
+            "number": 8,
+            "gap_MeV": 3.37946,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -36.74622,
+            "e_above": -33.36676
+          },
+          {
+            "number": 2,
+            "gap_MeV": 3.06056,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -40.0746,
+            "e_above": -37.01404
+          },
+          {
+            "number": 82,
+            "gap_MeV": 2.98172,
+            "below": "3s_1/2",
+            "above": "1h_9/2",
+            "e_below": -19.43877,
+            "e_above": -16.45705
+          },
+          {
+            "number": 126,
+            "gap_MeV": 2.47605,
+            "below": "3p_1/2",
+            "above": "1i_11/2",
+            "e_below": -12.34445,
+            "e_above": -9.8684
+          },
+          {
+            "number": 20,
+            "gap_MeV": 2.3617,
+            "below": "2s_1/2",
+            "above": "1f_7/2",
+            "e_below": -31.58119,
+            "e_above": -29.21949
+          },
+          {
+            "number": 50,
+            "gap_MeV": 2.14488,
+            "below": "1g_9/2",
+            "above": "1g_7/2",
+            "e_below": -24.63628,
+            "e_above": -22.4914
+          }
+        ]
+      }
+    },
+    "304_120": {
+      "Bohr-Mottelson (1969)": {
+        "Z_gap_114": 1.83433,
+        "Z_gap_120": 0.96348,
+        "Z_gap_126": 0.38359,
+        "N_gap_184": 2.05167,
+        "proton_dE_shell_MeV": -2.3544,
+        "neutron_dE_shell_MeV": -6.6594,
+        "total_dE_shell_MeV": -9.0138,
+        "proton_rms_fm": 6.2987,
+        "neutron_rms_fm": 6.4943,
+        "proton_rho0_fm3": 0.04688,
+        "neutron_rho0_fm3": 0.0947,
+        "proton_top_gaps": [
+          {
+            "number": 228,
+            "gap_MeV": 3.18562,
+            "below": "2h_11/2",
+            "above": "3f_7/2",
+            "e_below": 8.61785,
+            "e_above": 11.80347
+          },
+          {
+            "number": 8,
+            "gap_MeV": 2.81089,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -24.83386,
+            "e_above": -22.02297
+          },
+          {
+            "number": 58,
+            "gap_MeV": 2.74585,
+            "below": "1g_7/2",
+            "above": "1h_11/2",
+            "e_below": -11.70426,
+            "e_above": -8.95841
+          },
+          {
+            "number": 34,
+            "gap_MeV": 2.68399,
+            "below": "1f_5/2",
+            "above": "2p_3/2",
+            "e_below": -16.86353,
+            "e_above": -14.17955
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.66603,
+            "below": "2g_9/2",
+            "above": "2g_7/2",
+            "e_below": 2.54426,
+            "e_above": 5.21029
+          },
+          {
+            "number": 2,
+            "gap_MeV": 2.30337,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -27.46887,
+            "e_above": -25.1655
+          }
+        ],
+        "neutron_top_gaps": [
+          {
+            "number": 8,
+            "gap_MeV": 3.37065,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -37.6196,
+            "e_above": -34.24895
+          },
+          {
+            "number": 2,
+            "gap_MeV": 3.03682,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -40.91044,
+            "e_above": -37.87362
+          },
+          {
+            "number": 82,
+            "gap_MeV": 2.86099,
+            "below": "3s_1/2",
+            "above": "1h_9/2",
+            "e_below": -20.39718,
+            "e_above": -17.53619
+          },
+          {
+            "number": 20,
+            "gap_MeV": 2.36324,
+            "below": "2s_1/2",
+            "above": "1f_7/2",
+            "e_below": -32.48472,
+            "e_above": -30.12148
+          },
+          {
+            "number": 126,
+            "gap_MeV": 2.31613,
+            "below": "3p_1/2",
+            "above": "1i_11/2",
+            "e_below": -13.32208,
+            "e_above": -11.00595
+          },
+          {
+            "number": 378,
+            "gap_MeV": 2.30128,
+            "below": "1m_21/2",
+            "above": "1l_17/2",
+            "e_below": 8.8034,
+            "e_above": 11.10469
+          }
+        ]
+      },
+      "Universal (Cwiok 1987)": {
+        "Z_gap_114": 1.65056,
+        "Z_gap_120": 1.0075,
+        "Z_gap_126": 0.27582,
+        "N_gap_184": 1.61273,
+        "proton_dE_shell_MeV": -1.521,
+        "neutron_dE_shell_MeV": -3.3896,
+        "total_dE_shell_MeV": -4.9106,
+        "proton_rms_fm": 6.3051,
+        "neutron_rms_fm": 6.8387,
+        "proton_rho0_fm3": 0.04699,
+        "neutron_rho0_fm3": 0.08147,
+        "proton_top_gaps": [
+          {
+            "number": 228,
+            "gap_MeV": 3.11023,
+            "below": "1k_17/2",
+            "above": "3f_7/2",
+            "e_below": 7.88471,
+            "e_above": 10.99493
+          },
+          {
+            "number": 8,
+            "gap_MeV": 2.94272,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -25.47145,
+            "e_above": -22.52873
+          },
+          {
+            "number": 58,
+            "gap_MeV": 2.8941,
+            "below": "1g_7/2",
+            "above": "2d_5/2",
+            "e_below": -12.42264,
+            "e_above": -9.52854
+          },
+          {
+            "number": 34,
+            "gap_MeV": 2.75333,
+            "below": "1f_5/2",
+            "above": "2p_3/2",
+            "e_below": -17.53829,
+            "e_above": -14.78496
+          },
+          {
+            "number": 92,
+            "gap_MeV": 2.68957,
+            "below": "1h_9/2",
+            "above": "2f_7/2",
+            "e_below": -6.63739,
+            "e_above": -3.94782
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.55929,
+            "below": "2g_9/2",
+            "above": "2g_7/2",
+            "e_below": 1.87952,
+            "e_above": 4.43882
+          }
+        ],
+        "neutron_top_gaps": [
+          {
+            "number": 82,
+            "gap_MeV": 2.88011,
+            "below": "3s_1/2",
+            "above": "1h_9/2",
+            "e_below": -19.44779,
+            "e_above": -16.56768
+          },
+          {
+            "number": 8,
+            "gap_MeV": 2.87667,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -34.84208,
+            "e_above": -31.96541
+          },
+          {
+            "number": 2,
+            "gap_MeV": 2.6787,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -37.82494,
+            "e_above": -35.14625
+          },
+          {
+            "number": 126,
+            "gap_MeV": 2.3861,
+            "below": "3p_1/2",
+            "above": "2g_9/2",
+            "e_below": -12.99454,
+            "e_above": -10.60845
+          },
+          {
+            "number": 50,
+            "gap_MeV": 2.34616,
+            "below": "1g_9/2",
+            "above": "1g_7/2",
+            "e_below": -24.365,
+            "e_above": -22.01883
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.24066,
+            "below": "1j_15/2",
+            "above": "3d_5/2",
+            "e_below": -10.40842,
+            "e_above": -8.16776
+          }
+        ]
+      },
+      "Blomqvist-Wahlborn (1960)": {
+        "Z_gap_114": 1.86303,
+        "Z_gap_120": 0.94339,
+        "Z_gap_126": 0.40795,
+        "N_gap_184": 2.0132,
+        "proton_dE_shell_MeV": -2.422,
+        "neutron_dE_shell_MeV": -6.5294,
+        "total_dE_shell_MeV": -8.9514,
+        "proton_rms_fm": 6.2991,
+        "neutron_rms_fm": 6.4946,
+        "proton_rho0_fm3": 0.04688,
+        "neutron_rho0_fm3": 0.0947,
+        "proton_top_gaps": [
+          {
+            "number": 228,
+            "gap_MeV": 3.1993,
+            "below": "2h_11/2",
+            "above": "3f_7/2",
+            "e_below": 8.59289,
+            "e_above": 11.79219
+          },
+          {
+            "number": 8,
+            "gap_MeV": 2.80251,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -24.83055,
+            "e_above": -22.02804
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.70777,
+            "below": "2g_9/2",
+            "above": "2g_7/2",
+            "e_below": 2.52554,
+            "e_above": 5.23331
+          },
+          {
+            "number": 58,
+            "gap_MeV": 2.70453,
+            "below": "1g_7/2",
+            "above": "1h_11/2",
+            "e_below": -11.6874,
+            "e_above": -8.98287
+          },
+          {
+            "number": 34,
+            "gap_MeV": 2.66997,
+            "below": "1f_5/2",
+            "above": "2p_3/2",
+            "e_below": -16.85242,
+            "e_above": -14.18245
+          },
+          {
+            "number": 2,
+            "gap_MeV": 2.30154,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -27.46887,
+            "e_above": -25.16733
+          }
+        ],
+        "neutron_top_gaps": [
+          {
+            "number": 8,
+            "gap_MeV": 3.36374,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -37.61707,
+            "e_above": -34.25333
+          },
+          {
+            "number": 2,
+            "gap_MeV": 3.03542,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -40.91044,
+            "e_above": -37.87502
+          },
+          {
+            "number": 82,
+            "gap_MeV": 2.88435,
+            "below": "3s_1/2",
+            "above": "1h_9/2",
+            "e_below": -20.39718,
+            "e_above": -17.51283
+          },
+          {
+            "number": 378,
+            "gap_MeV": 2.44341,
+            "below": "1m_21/2",
+            "above": "1l_17/2",
+            "e_below": 8.72455,
+            "e_above": 11.16795
+          },
+          {
+            "number": 20,
+            "gap_MeV": 2.35407,
+            "below": "2s_1/2",
+            "above": "1f_7/2",
+            "e_below": -32.48472,
+            "e_above": -30.13065
+          },
+          {
+            "number": 126,
+            "gap_MeV": 2.34002,
+            "below": "3p_1/2",
+            "above": "1i_11/2",
+            "e_below": -13.31374,
+            "e_above": -10.97371
+          }
+        ]
+      }
+    },
+    "310_126": {
+      "Bohr-Mottelson (1969)": {
+        "Z_gap_114": 1.81962,
+        "Z_gap_120": 0.97379,
+        "Z_gap_126": 0.26491,
+        "N_gap_184": 2.04758,
+        "proton_dE_shell_MeV": 1.2238,
+        "neutron_dE_shell_MeV": -5.7549,
+        "total_dE_shell_MeV": -4.5311,
+        "proton_rms_fm": 6.3441,
+        "neutron_rms_fm": 6.5002,
+        "proton_rho0_fm3": 0.0578,
+        "neutron_rho0_fm3": 0.09466,
+        "proton_top_gaps": [
+          {
+            "number": 228,
+            "gap_MeV": 3.01288,
+            "below": "2h_11/2",
+            "above": "3f_7/2",
+            "e_below": 9.82436,
+            "e_above": 12.83725
+          },
+          {
+            "number": 8,
+            "gap_MeV": 2.7231,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -23.04391,
+            "e_above": -20.32081
+          },
+          {
+            "number": 34,
+            "gap_MeV": 2.72204,
+            "below": "1f_5/2",
+            "above": "2p_3/2",
+            "e_below": -15.25069,
+            "e_above": -12.52865
+          },
+          {
+            "number": 58,
+            "gap_MeV": 2.65794,
+            "below": "1g_7/2",
+            "above": "1h_11/2",
+            "e_below": -10.18832,
+            "e_above": -7.53038
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.64205,
+            "below": "2g_9/2",
+            "above": "2g_7/2",
+            "e_below": 3.86812,
+            "e_above": 6.51017
+          },
+          {
+            "number": 18,
+            "gap_MeV": 2.29241,
+            "below": "1d_3/2",
+            "above": "2s_1/2",
+            "e_below": -19.56717,
+            "e_above": -17.27476
+          }
+        ],
+        "neutron_top_gaps": [
+          {
+            "number": 8,
+            "gap_MeV": 3.35373,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -38.4583,
+            "e_above": -35.10456
+          },
+          {
+            "number": 2,
+            "gap_MeV": 3.01161,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -41.7148,
+            "e_above": -38.70319
+          },
+          {
+            "number": 82,
+            "gap_MeV": 2.76988,
+            "below": "3s_1/2",
+            "above": "1h_9/2",
+            "e_below": -21.32779,
+            "e_above": -18.55791
+          },
+          {
+            "number": 20,
+            "gap_MeV": 2.35433,
+            "below": "2s_1/2",
+            "above": "1f_7/2",
+            "e_below": -33.35686,
+            "e_above": -31.00253
+          },
+          {
+            "number": 126,
+            "gap_MeV": 2.19085,
+            "below": "3p_1/2",
+            "above": "1i_11/2",
+            "e_below": -14.26859,
+            "e_above": -12.07774
+          },
+          {
+            "number": 184,
+            "gap_MeV": 2.04758,
+            "below": "3d_3/2",
+            "above": "2h_11/2",
+            "e_below": -7.41087,
+            "e_above": -5.3633
+          }
+        ]
+      },
+      "Universal (Cwiok 1987)": {
+        "Z_gap_114": 1.6883,
+        "Z_gap_120": 1.00819,
+        "Z_gap_126": 0.1648,
+        "N_gap_184": 1.5737,
+        "proton_dE_shell_MeV": 1.0811,
+        "neutron_dE_shell_MeV": -2.851,
+        "total_dE_shell_MeV": -1.7699,
+        "proton_rms_fm": 6.3556,
+        "neutron_rms_fm": 6.8399,
+        "proton_rho0_fm3": 0.0577,
+        "neutron_rho0_fm3": 0.08165,
+        "proton_top_gaps": [
+          {
+            "number": 228,
+            "gap_MeV": 3.02882,
+            "below": "2h_11/2",
+            "above": "3f_7/2",
+            "e_below": 9.22677,
+            "e_above": 12.25559
+          },
+          {
+            "number": 58,
+            "gap_MeV": 2.91387,
+            "below": "1g_7/2",
+            "above": "2d_5/2",
+            "e_below": -10.70471,
+            "e_above": -7.79084
+          },
+          {
+            "number": 8,
+            "gap_MeV": 2.85011,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -23.46774,
+            "e_above": -20.61763
+          },
+          {
+            "number": 34,
+            "gap_MeV": 2.78615,
+            "below": "1f_5/2",
+            "above": "2p_3/2",
+            "e_below": -15.71943,
+            "e_above": -12.93328
+          },
+          {
+            "number": 92,
+            "gap_MeV": 2.63407,
+            "below": "1h_9/2",
+            "above": "1i_13/2",
+            "e_below": -5.02635,
+            "e_above": -2.39228
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.54673,
+            "below": "2g_9/2",
+            "above": "2g_7/2",
+            "e_below": 3.37584,
+            "e_above": 5.92257
+          }
+        ],
+        "neutron_top_gaps": [
+          {
+            "number": 8,
+            "gap_MeV": 2.87078,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -35.89511,
+            "e_above": -33.02433
+          },
+          {
+            "number": 82,
+            "gap_MeV": 2.78682,
+            "below": "3s_1/2",
+            "above": "1h_9/2",
+            "e_below": -20.55985,
+            "e_above": -17.77303
+          },
+          {
+            "number": 2,
+            "gap_MeV": 2.66068,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -38.8487,
+            "e_above": -36.18802
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.29622,
+            "below": "1j_15/2",
+            "above": "3d_5/2",
+            "e_below": -11.52455,
+            "e_above": -9.22833
+          },
+          {
+            "number": 50,
+            "gap_MeV": 2.26976,
+            "below": "1g_9/2",
+            "above": "1g_7/2",
+            "e_below": -25.45258,
+            "e_above": -23.18282
+          },
+          {
+            "number": 126,
+            "gap_MeV": 2.2574,
+            "below": "3p_1/2",
+            "above": "1i_11/2",
+            "e_below": -14.11005,
+            "e_above": -11.85265
+          }
+        ]
+      },
+      "Blomqvist-Wahlborn (1960)": {
+        "Z_gap_114": 1.84809,
+        "Z_gap_120": 0.95387,
+        "Z_gap_126": 0.28913,
+        "N_gap_184": 2.00947,
+        "proton_dE_shell_MeV": 1.2114,
+        "neutron_dE_shell_MeV": -5.9946,
+        "total_dE_shell_MeV": -4.7832,
+        "proton_rms_fm": 6.3444,
+        "neutron_rms_fm": 6.5005,
+        "proton_rho0_fm3": 0.0578,
+        "neutron_rho0_fm3": 0.09466,
+        "proton_top_gaps": [
+          {
+            "number": 228,
+            "gap_MeV": 3.0297,
+            "below": "2h_11/2",
+            "above": "3f_7/2",
+            "e_below": 9.7997,
+            "e_above": 12.8294
+          },
+          {
+            "number": 8,
+            "gap_MeV": 2.71467,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -23.04056,
+            "e_above": -20.32589
+          },
+          {
+            "number": 34,
+            "gap_MeV": 2.70807,
+            "below": "1f_5/2",
+            "above": "2p_3/2",
+            "e_below": -15.2396,
+            "e_above": -12.53153
+          },
+          {
+            "number": 164,
+            "gap_MeV": 2.68342,
+            "below": "2g_9/2",
+            "above": "2g_7/2",
+            "e_below": 3.84958,
+            "e_above": 6.533
+          },
+          {
+            "number": 58,
+            "gap_MeV": 2.61679,
+            "below": "1g_7/2",
+            "above": "1h_11/2",
+            "e_below": -10.17153,
+            "e_above": -7.55474
+          },
+          {
+            "number": 18,
+            "gap_MeV": 2.28579,
+            "below": "1d_3/2",
+            "above": "2s_1/2",
+            "e_below": -19.56054,
+            "e_above": -17.27476
+          }
+        ],
+        "neutron_top_gaps": [
+          {
+            "number": 8,
+            "gap_MeV": 3.34707,
+            "below": "1p_1/2",
+            "above": "1d_5/2",
+            "e_below": -38.45585,
+            "e_above": -35.10879
+          },
+          {
+            "number": 2,
+            "gap_MeV": 3.01026,
+            "below": "1s_1/2",
+            "above": "1p_3/2",
+            "e_below": -41.7148,
+            "e_above": -38.70454
+          },
+          {
+            "number": 82,
+            "gap_MeV": 2.7925,
+            "below": "3s_1/2",
+            "above": "1h_9/2",
+            "e_below": -21.32779,
+            "e_above": -18.53529
+          },
+          {
+            "number": 20,
+            "gap_MeV": 2.34547,
+            "below": "2s_1/2",
+            "above": "1f_7/2",
+            "e_below": -33.35686,
+            "e_above": -31.01139
+          },
+          {
+            "number": 318,
+            "gap_MeV": 2.31737,
+            "below": "1k_15/2",
+            "above": "3g_7/2",
+            "e_below": 2.35904,
+            "e_above": 4.67642
+          },
+          {
+            "number": 126,
+            "gap_MeV": 2.21395,
+            "below": "3p_1/2",
+            "above": "1i_11/2",
+            "e_below": -14.26044,
+            "e_above": -12.04649
+          }
+        ]
+      }
+    }
+  },
+  "spin_orbit_scan_304_120": [
+    {
+      "so_scale": 0.0,
+      "Z_gap_114": 0.0,
+      "Z_gap_120": 0.0,
+      "Z_gap_126": 0.0,
+      "N_gap_184": 0.0,
+      "total_dE_shell_MeV": 23.3271
+    },
+    {
+      "so_scale": 0.5,
+      "Z_gap_114": 0.25755,
+      "Z_gap_120": 1.5805,
+      "Z_gap_126": 0.0,
+      "N_gap_184": 1.27235,
+      "total_dE_shell_MeV": -0.9715
+    },
+    {
+      "so_scale": 0.8,
+      "Z_gap_114": 1.08889,
+      "Z_gap_120": 1.24351,
+      "Z_gap_126": 0.01718,
+      "N_gap_184": 2.09503,
+      "total_dE_shell_MeV": -6.0329
+    },
+    {
+      "so_scale": 1.0,
+      "Z_gap_114": 1.65056,
+      "Z_gap_120": 1.0075,
+      "Z_gap_126": 0.27582,
+      "N_gap_184": 1.61273,
+      "total_dE_shell_MeV": -4.9106
+    },
+    {
+      "so_scale": 1.15,
+      "Z_gap_114": 1.94759,
+      "Z_gap_120": 0.83169,
+      "Z_gap_126": 0.46431,
+      "N_gap_184": 0.90764,
+      "total_dE_shell_MeV": -2.1362
+    },
+    {
+      "so_scale": 1.3,
+      "Z_gap_114": 2.19928,
+      "Z_gap_120": 0.65692,
+      "Z_gap_126": 0.64822,
+      "N_gap_184": 0.18129,
+      "total_dE_shell_MeV": 2.2825
+    }
+  ],
+  "liquid_drop_fissility": [
+    {
+      "Z": 26,
+      "N": 30,
+      "A": 56,
+      "E_S0_MeV": 269.186,
+      "E_C0_MeV": 126.688,
+      "fissility_x": 0.23532,
+      "B_f_LDM_MeV": 87.6248,
+      "B_LDM_MeV": 474.02,
+      "name": "56Fe"
+    },
+    {
+      "Z": 82,
+      "N": 126,
+      "A": 208,
+      "E_S0_MeV": 599.369,
+      "E_C0_MeV": 813.69,
+      "fissility_x": 0.67879,
+      "B_f_LDM_MeV": 14.4609,
+      "B_LDM_MeV": 1586.566,
+      "name": "208Pb"
+    },
+    {
+      "Z": 92,
+      "N": 146,
+      "A": 238,
+      "E_S0_MeV": 647.109,
+      "E_C0_MeV": 979.27,
+      "fissility_x": 0.75665,
+      "B_f_LDM_MeV": 6.789,
+      "B_LDM_MeV": 1760.93,
+      "name": "238U"
+    },
+    {
+      "Z": 102,
+      "N": 152,
+      "A": 254,
+      "E_S0_MeV": 692.757,
+      "E_C0_MeV": 1177.9,
+      "fissility_x": 0.85015,
+      "B_f_LDM_MeV": 1.6969,
+      "B_LDM_MeV": 1835.102,
+      "name": "254No"
+    },
+    {
+      "Z": 114,
+      "N": 174,
+      "A": 288,
+      "E_S0_MeV": 746.534,
+      "E_C0_MeV": 1411.014,
+      "fissility_x": 0.94504,
+      "B_f_LDM_MeV": 0.0902,
+      "B_LDM_MeV": 2006.655,
+      "name": "288Fl"
+    },
+    {
+      "Z": 118,
+      "N": 176,
+      "A": 294,
+      "E_S0_MeV": 763.453,
+      "E_C0_MeV": 1501.415,
+      "fissility_x": 0.98331,
+      "B_f_LDM_MeV": 0.0026,
+      "B_LDM_MeV": 2023.082,
+      "name": "294Og"
+    },
+    {
+      "Z": 114,
+      "N": 184,
+      "A": 298,
+      "E_S0_MeV": 746.263,
+      "E_C0_MeV": 1395.051,
+      "fissility_x": 0.93469,
+      "B_f_LDM_MeV": 0.1513,
+      "B_LDM_MeV": 2069.012,
+      "name": "298Fl"
+    },
+    {
+      "Z": 120,
+      "N": 179,
+      "A": 299,
+      "E_S0_MeV": 772.058,
+      "E_C0_MeV": 1544.038,
+      "fissility_x": 0.99995,
+      "B_f_LDM_MeV": 0.0,
+      "B_LDM_MeV": 2044.628,
+      "name": "299_120"
+    },
+    {
+      "Z": 120,
+      "N": 184,
+      "A": 304,
+      "E_S0_MeV": 772.554,
+      "E_C0_MeV": 1535.526,
+      "fissility_x": 0.9938,
+      "B_f_LDM_MeV": 0.0001,
+      "B_LDM_MeV": 2079.632,
+      "name": "304_120"
+    },
+    {
+      "Z": 126,
+      "N": 184,
+      "A": 310,
+      "E_S0_MeV": 796.862,
+      "E_C0_MeV": 1681.924,
+      "fissility_x": 1.05534,
+      "B_f_LDM_MeV": 0.0,
+      "B_LDM_MeV": 2076.568,
+      "name": "310_126"
+    }
+  ],
+  "reaction_kinematics": {
+    "48Ca+244Pu->292Fl*": {
+      "Q_fus_MeV": -158.017,
+      "V_Bass_MeV": 197.305,
+      "R_Bass_fm": 12.79,
+      "E_star_at_Bass_MeV": 39.288,
+      "E_star_target_MeV": 40.0,
+      "E_cm_needed_MeV": 198.017,
+      "E_lab_center_MeV": 236.922,
+      "E_recoil_CN_MeV": 38.905,
+      "beta_recoil_CN": 0.016918
+    },
+    "50Ti+244Pu->294Lv*": {
+      "Q_fus_MeV": -179.774,
+      "V_Bass_MeV": 217.25,
+      "R_Bass_fm": 12.744,
+      "E_star_at_Bass_MeV": 37.476,
+      "E_star_target_MeV": 41.0,
+      "E_cm_needed_MeV": 220.774,
+      "E_lab_center_MeV": 265.952,
+      "E_recoil_CN_MeV": 45.179,
+      "beta_recoil_CN": 0.01817
+    },
+    "50Ti+249Cf->299_120*": {
+      "Q_fus_MeV": -196.906,
+      "V_Bass_MeV": 226.201,
+      "R_Bass_fm": 12.746,
+      "E_star_at_Bass_MeV": 29.295,
+      "E_star_target_MeV": 38.0,
+      "E_cm_needed_MeV": 234.906,
+      "E_lab_center_MeV": 282.009,
+      "E_recoil_CN_MeV": 47.104,
+      "beta_recoil_CN": 0.018397
+    }
+  }
+}
