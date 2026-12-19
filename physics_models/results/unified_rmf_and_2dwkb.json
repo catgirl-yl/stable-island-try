@@ -1,0 +1,183 @@
+{
+  "calibration_nl3_stage1": {
+    "train_nuclei": [
+      "16O",
+      "40Ca",
+      "48Ca",
+      "56Ni",
+      "90Zr",
+      "100Sn",
+      "132Sn",
+      "208Pb"
+    ],
+    "S_max_MeV": 4.1792,
+    "S_max_SE": 2.8042,
+    "c_mis_MeV": -382.53,
+    "c_mis_SE": 221.79,
+    "c_core_MeV": -17.2562,
+    "c_core_SE": 15.3633,
+    "R2_train": 0.4902,
+    "RMSE_train_MeV": 3.606,
+    "RMSE_LOO_CV_MeV": 7.83,
+    "train_points": [
+      {
+        "nucleus": "16O",
+        "S_true_MeV": 3.542,
+        "S_pred_MeV": 4.224,
+        "d_mis": 0.000117,
+        "core_rev": 0.0
+      },
+      {
+        "nucleus": "40Ca",
+        "S_true_MeV": 0.398,
+        "S_pred_MeV": 4.317,
+        "d_mis": 0.000359,
+        "core_rev": 0.0
+      },
+      {
+        "nucleus": "48Ca",
+        "S_true_MeV": 8.314,
+        "S_pred_MeV": 11.914,
+        "d_mis": 0.015342,
+        "core_rev": 0.10812
+      },
+      {
+        "nucleus": "56Ni",
+        "S_true_MeV": 6.643,
+        "S_pred_MeV": 10.251,
+        "d_mis": 0.000454,
+        "core_rev": 0.34181
+      },
+      {
+        "nucleus": "90Zr",
+        "S_true_MeV": 8.789,
+        "S_pred_MeV": 7.606,
+        "d_mis": 0.005198,
+        "core_rev": 0.08336
+      },
+      {
+        "nucleus": "100Sn",
+        "S_true_MeV": 13.894,
+        "S_pred_MeV": 7.635,
+        "d_mis": 0.000992,
+        "core_rev": 0.17829
+      },
+      {
+        "nucleus": "132Sn",
+        "S_true_MeV": 15.053,
+        "S_pred_MeV": 15.335,
+        "d_mis": 0.020059,
+        "core_rev": 0.20182
+      },
+      {
+        "nucleus": "208Pb",
+        "S_true_MeV": 14.804,
+        "S_pred_MeV": 10.156,
+        "d_mis": 0.011111,
+        "core_rev": 0.10003
+      }
+    ],
+    "held_out_superheavy": [
+      {
+        "nucleus": "298Fl",
+        "d_mis": 0.015289,
+        "core_rev": 0.26537,
+        "S_true_MeV": 4.485,
+        "S_pred_MeV": 14.607,
+        "error_MeV": 10.122
+      },
+      {
+        "nucleus": "304_120",
+        "d_mis": 0.010848,
+        "core_rev": 0.42584,
+        "S_true_MeV": 4.911,
+        "S_pred_MeV": 15.677,
+        "error_MeV": 10.767
+      },
+      {
+        "nucleus": "310_126",
+        "d_mis": 0.005613,
+        "core_rev": 0.13944,
+        "S_true_MeV": 1.77,
+        "S_pred_MeV": 8.733,
+        "error_MeV": 6.963
+      }
+    ],
+    "raw_rmf_minus_ldm_R2": 0.1121,
+    "raw_rmf_minus_ldm_LOO_MeV": 25.844
+  },
+  "unified_barriers_and_2d_wkb": {
+    "208Pb": {
+      "B_axial_canonical_MeV": 21.735,
+      "B_axial_grid_MeV": 21.616,
+      "B_2D_least_action_MeV": 21.616,
+      "saddle_lowering_MeV": 0.0,
+      "beta_star_canonical": 0.3,
+      "kappa": "inf",
+      "max_abs_beta3_on_path": 0.0825,
+      "S_WKB_1D": 11.666,
+      "S_WKB_2D": 11.666,
+      "log10_P_sf_1D": -10.13,
+      "log10_P_sf_2D": -10.13,
+      "log10_T_half_1D_s": -10.53,
+      "log10_T_half_2D_s": -10.53,
+      "S_WS_Univ_MeV": 14.804,
+      "fissility_x": 0.67879,
+      "a_stiff_MeV": -154.019
+    },
+    "298Fl": {
+      "B_axial_canonical_MeV": 6.24,
+      "B_axial_grid_MeV": 6.21,
+      "B_2D_least_action_MeV": 6.21,
+      "saddle_lowering_MeV": 0.0,
+      "beta_star_canonical": 0.3,
+      "kappa": "inf",
+      "max_abs_beta3_on_path": 0.1575,
+      "S_WKB_1D": 5.639,
+      "S_WKB_2D": 5.639,
+      "log10_P_sf_1D": -4.9,
+      "log10_P_sf_2D": -4.9,
+      "log10_T_half_1D_s": -15.76,
+      "log10_T_half_2D_s": -15.76,
+      "S_WS_Univ_MeV": 4.485,
+      "fissility_x": 0.93469,
+      "a_stiff_MeV": -38.99
+    },
+    "304_120": {
+      "B_axial_canonical_MeV": 5.083,
+      "B_axial_grid_MeV": 5.079,
+      "B_2D_least_action_MeV": 5.079,
+      "saddle_lowering_MeV": 0.0,
+      "beta_star_canonical": 0.3,
+      "kappa": "inf",
+      "max_abs_beta3_on_path": 0.1575,
+      "S_WKB_1D": 5.217,
+      "S_WKB_2D": 5.217,
+      "log10_P_sf_1D": -4.53,
+      "log10_P_sf_2D": -4.53,
+      "log10_T_half_1D_s": -16.13,
+      "log10_T_half_2D_s": -16.13,
+      "S_WS_Univ_MeV": 4.911,
+      "fissility_x": 0.9938,
+      "a_stiff_MeV": -3.833
+    },
+    "310_126": {
+      "B_axial_canonical_MeV": 0.538,
+      "B_axial_grid_MeV": 0.538,
+      "B_2D_least_action_MeV": 0.499,
+      "saddle_lowering_MeV": 0.04,
+      "beta_star_canonical": 0.2228,
+      "kappa": 2.23,
+      "max_abs_beta3_on_path": 0.1575,
+      "S_WKB_1D": 0.143,
+      "S_WKB_2D": 0.0,
+      "log10_P_sf_1D": -0.37,
+      "log10_P_sf_2D": -0.3,
+      "log10_T_half_1D_s": -20.29,
+      "log10_T_half_2D_s": -20.36,
+      "S_WS_Univ_MeV": 1.77,
+      "fissility_x": 1.05534,
+      "a_stiff_MeV": 35.28
+    }
+  }
+}

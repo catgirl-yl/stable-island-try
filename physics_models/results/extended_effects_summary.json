@@ -1,0 +1,45 @@
+{
+  "triaxial_octupole_baseline": {
+    "nucleus": "304_120 (Univ-1987)",
+    "B_axial_MeV": 5.083,
+    "example_lowering_g1p5_k1p0_MeV": 3.958,
+    "example_lowering_g2p0_k1p5_MeV": 3.75
+  },
+  "pairing_racah_1j15_2": {
+    "Omega": 8,
+    "G_MeV": 0.25,
+    "max_condensation_at_p": 4,
+    "max_condensation_MeV": -5.0,
+    "blocking_cost_at_half_fill_MeV": 1.0
+  },
+  "quasifission_entrance_channels": [
+    {
+      "reaction": "48Ca+244Pu",
+      "Z1Z2": 1880,
+      "chi_eff": 190.225,
+      "V_Bass_MeV": 197.305,
+      "E_star_Bass_MeV": 39.288
+    },
+    {
+      "reaction": "50Ti+244Pu",
+      "Z1Z2": 2068,
+      "chi_eff": 208.198,
+      "V_Bass_MeV": 217.25,
+      "E_star_Bass_MeV": 37.476
+    },
+    {
+      "reaction": "50Ti+249Cf",
+      "Z1Z2": 2156,
+      "chi_eff": 216.135,
+      "V_Bass_MeV": 226.201,
+      "E_star_Bass_MeV": 29.295
+    }
+  ],
+  "rmf_304_120_gradient_reversal": {
+    "r_core_max_fm": 2.917,
+    "max_positive_drho_dr_fm4": 0.01421,
+    "r_surf_min_fm": 7.613,
+    "min_negative_drho_dr_fm4": -0.03167,
+    "ratio_core_to_surf_abs": 0.4485
+  }
+}

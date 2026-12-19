@@ -1,9 +1,15 @@
 name = "island_of_stability"
 version = "0.1.0"
-defaultTargets = ["IslandOfStability", "BarrierPhaseTransition"]
+defaultTargets = ["IslandOfStability", "BarrierPhaseTransition", "ExtendedSuperheavy", "CausalChain"]
 
 [[lean_lib]]
 name = "IslandOfStability"
 
 [[lean_lib]]
 name = "BarrierPhaseTransition"
+
+[[lean_lib]]
+name = "ExtendedSuperheavy"
+
+[[lean_lib]]
+name = "CausalChain"

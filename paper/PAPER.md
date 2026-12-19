@@ -6,7 +6,7 @@
 
 ## 摘要
 
-本文针对超重核物理中的“稳定岛”（Island of Stability）核心问题，建立了一套**完全可复现、可机器验证的解析-数值-蒙特卡洛联合研究框架**。首先，在不依赖任何外部数学库的纯 **Lean 4.37.1** 内核中形式化并证明了 **40 条定理**（零 `sorry`、零自定义公理），严格推导了：(i) 强自旋-轨道耦合下的简并守恒、加权迹为零及入侵态迁移闭式幻数公式，导出全部经典幻数与超重幻数 `[2, 8, 20, 28, 50, 82, 126, 184, 258]` 并阐明 $Z=114, 120, 126$ 作为竞争子壳闭合的组合起源；(ii) 谐振子 + 自旋-轨道模型中入侵态翻转的充要条件 $\omega < c(N+1)$ 及其向更高壳的必然延续性；(iii) Bohr–Wheeler 宏观液滴失稳判据及周期表的有限终止；(iv) 在超临界库仑区（裂变度 $x>1$），基于四次 Strutinsky 壳阻尼势的**精确平方和（SOS）分解**，给出无微积分近似的闭式裂变势垒公式 $B_f = S(1 - a\beta_s^2 / 4S)^2$、相变阈值 $\kappa = 4S/(a\beta_s^2) = 1$、鞍点唯一性与超重稳定岛的有限终止定理；(v) 离散 Cauchy–Schwarz（Lagrange）重叠不等式，从数学上解释了质子-中子径向密度失配如何削弱双幻增强并形成 2026 年报道的“平坦稳定岛”。
+本文针对超重核物理中的“稳定岛”（Island of Stability）核心问题，建立了一套**完全可复现、可机器验证的解析-数值-蒙特卡洛联合研究框架**。首先，在不依赖任何外部数学库的纯 **Lean 4.37.1** 内核中形式化并证明了 **72 条定理**（零 `sorry`、零自定义公理），严格推导了：(i) 强自旋-轨道耦合下的简并守恒、加权迹为零及入侵态迁移闭式幻数公式，导出全部经典幻数与超重幻数 `[2, 8, 20, 28, 50, 82, 126, 184, 258]` 并阐明 $Z=114, 120, 126$ 作为竞争子壳闭合的组合起源；(ii) 谐振子 + 自旋-轨道模型中入侵态翻转的充要条件 $\omega < c(N+1)$ 及其向更高壳的必然延续性；(iii) Bohr–Wheeler 宏观液滴失稳判据及周期表的有限终止；(iv) 在超临界库仑区（裂变度 $x>1$），基于四次 Strutinsky 壳阻尼势的**精确平方和（SOS）分解**，给出无微积分近似的闭式裂变势垒公式 $B_f = S(1 - a\beta_s^2 / 4S)^2$、相变阈值 $\kappa = 4S/(a\beta_s^2) = 1$、鞍点唯一性与超重稳定岛的有限终止定理；(v) 离散 Cauchy–Schwarz（Lagrange）重叠不等式，从数学上解释了质子-中子径向密度失配如何削弱双幻增强并形成 2026 年报道的“平坦稳定岛”。
 
 其次，本文通过有限差分对角化真实求解了三组标准球形 **Woods–Saxon + 自旋-轨道 + 库仑** 径向 Schrödinger 方程，并将所算 Strutinsky 壳修正与 Myers–Swiatecki 液滴参数代入上述闭式定理。在 Universal（Ćwiok 1987）参数下，无需任何拟合，直接得到 $^{304}\text{120}$ 的势垒 $B_f = 5.08\text{ MeV}$（与 2026 年 11 月 MDC-RMF 计算结果 $\sim 5\text{ MeV}$ 高度吻合）及 $^{310}\text{126}$ 在 $x=1.055$ 超临界区的微弱势垒 $B_f = 0.54\text{ MeV}$。最后，通过 **Geant4 11.3.2** 对 $^{50}\text{Ti} + {}^{244}\text{Pu}/^{249}\text{Cf}$ 靶材能损及 DSSD + Box 硅阵列 $\alpha$ 探测链进行真实蒙特卡洛校核，并如实报告了 Geant4 `option4` 在超重核 $Z=120$ 低能区（$\sim 0.15\text{ MeV/u}$）的 $+3.47\text{ MeV}$ 数值非守恒异常。
 
@@ -76,6 +76,33 @@ $$U(\beta^2) = -\frac{a}{2}\beta^2 - S\left(1 - \frac{\beta^2}{\beta_s^2}\right)
 
 ---
 
+## 2.5 扩展定理：三轴/八极形变、动力学对关联、准裂变与 RMF 密度依赖（新增 23 条，总计 63 条 Lean 4 定理）
+
+在 [ExtendedSuperheavy.lean](file:///Users/blackfruithouse/Documents/稳定岛问题/lean_proofs/ExtendedSuperheavy.lean) 中补充验证了以下四个关键物理效应（全部零 `sorry`、零自定义公理，配图见 [extended_effects_4panel.png](file:///Users/blackfruithouse/Documents/稳定岛问题/physics_models/figures/extended_effects_4panel.png)）：
+
+1. **三轴 ($\gamma$) 与八极 ($\beta_3$) 形变路径**：横向柔度势 $U_{\mathrm{ax}}+\frac{k}{2}y^2-gy = U_{\mathrm{ax}}-\frac{g^2}{2k}+\frac{(ky-g)^2}{2k}$ 严格压低轴对称鞍点；反射对称八极 Landau 势 $V(\beta_3)=\frac{\alpha}{2}\beta_3^2+\frac{\lambda}{4}\beta_3^4$ 在 $\alpha<0$ 时于 $\beta_{3*}^2=-\alpha/\lambda$ 处发生自发对称破缺并降低势垒 $\alpha^2/(4\lambda)$。
+2. **动力学对关联**：精确 Racah 辛尼奥里蒂-0 配对能 $E_{\mathrm{pair}}=-Gp(\Omega-p+1)$ 在半满 $2p=\Omega+1$ 处达到最大凝聚（在 $1j_{15/2}, \Omega=8, G=0.25\MeV$ 下为 $-5.0\MeV$，奇核阻塞代价 $+1.0\MeV$）；且由 cranking 惯量标度 $B_{\mathrm{coll}}\propto \Delta^{-2}$，动力学配对能隙增大 $\Delta_2>\Delta_1$ 严格压低 WKB 隧穿作用量平方。
+3. **俘获过程中的准裂变竞争**：$P_{\mathrm{CN}}=\Gamma_{\mathrm{CN}}/(\Gamma_{\mathrm{CN}}+\Gamma_{\mathrm{qf}})$ 满足严格么正界与单调抑制，且入口库仑排斥按 $^{48}\text{Ca}+{}^{244}\text{Pu}\,(1880) < {}^{50}\text{Ti}+{}^{244}\text{Pu}\,(2068) < {}^{50}\text{Ti}+{}^{249}\text{Cf}\,(2156)$ 严格递增；激发能窗代理 $e(E_{\mathrm{cut}}-e)$ 存在唯一内极大 $e=E_{\mathrm{cut}}/2$。
+4. **相对论多体密度依赖（RMF）**：证明标量吸引与矢量排斥在中心束缚中抵消（$V+S<0$）却在自旋-轨道项中相长叠加（$V-S>|V+S|$），有效质量 $M^*=M-g_\sigma\sigma<M$ 放大 $1/(M^*)^2$；在 $^{304}\text{120}$ 的真实 Univ-1987 质子密度求导中直接检出**内部气泡正梯度 $+0.0142\fm^{-4}$ ($r=2.92\fm$)，幅值达表面负梯度 ($-0.0317\fm^{-4}, r=7.61\fm$) 的 $44.9\%$**，直接验证核心-表面反向自旋-轨道抵消机制；并证明 $e(\rho)=-A\rho+B\rho^2$ 在 $\rho_0=A/(2B)$ 处存在唯一核物质饱和极小。
+
+---
+
+## 2.6 四阶段端到端因果链主定理（新增 9 条，总计 72 条 Lean 4 定理）
+
+在 [CausalChain.lean](file:///Users/blackfruithouse/Documents/稳定岛问题/lean_proofs/CausalChain.lean) 中将上述各模块合成为单一主定理 `rmf_to_fission_tunneling_chain`，严格证明：
+$$\text{RMF 密度失配 }\delta'_{\mathrm{mis}}>\delta_{\mathrm{mis}}
+\;\Longrightarrow\; S'_{\mathrm{eff}} < S_{\mathrm{eff}}
+\;\Longrightarrow\; B'_{\mathrm{MDC}} < B_{\mathrm{MDC}}
+\;\Longrightarrow\; S_{\mathrm{WKB}}'^{2} < S_{\mathrm{WKB}}^{2}
+\;\Longrightarrow\; P'_{\mathrm{sf}} > P_{\mathrm{sf}},\; T'_{1/2} < T_{1/2}.$$
+数值流水线 [unified_calibration_and_2dwkb.py](file:///Users/blackfruithouse/Documents/稳定岛问题/physics_models/unified_calibration_and_2dwkb.py) 与自洽求解器 [rmf_solver.py](file:///Users/blackfruithouse/Documents/稳定岛问题/physics_models/rmf_solver.py) 完成四项关键升级：
+1. **势垒口径统一**：`Table 1` 与 `Fig. 5` 严格对齐于 $\beta\in[0,\beta_s]$ 规范定义（$^{208}\mathrm{Pb}$ `21.73`, $^{298}\mathrm{Fl}$ `6.24`, $^{304}120$ `5.08`, $^{310}126$ `0.54 MeV`，断言误差 $<0.01\MeV$）。
+2. **独立样本外标定**：严格在 8 个基准核（$^{16}\mathrm{O}$–$^{208}\mathrm{Pb}$）上拟合 $(S_{\max}, c_{\mathrm{mis}}, c_{\mathrm{core}})$ 并在 3 个超重核上样本外检验；原始 $B_{\mathrm{RMF}}-B_{\mathrm{LDM}}$ 存在体能漂移（$R^2=0.112$, LOO $=25.8\MeV$），去漂移 Strutinsky $S$ 下为 $R^2=0.490$（$S_{\max}=+4.18\pm 2.80$, $c_{\mathrm{mis}}=-382.5\pm 221.8$, $c_{\mathrm{core}}=-17.26\pm 15.36$, LOO $=7.83\MeV$），超重核外推高估 $+7$–$+11\MeV$（如实揭示需引入 $A^{-1/3}$ 与费米面局域能级密度）。
+3. **真正自洽 NL3 RMF 交叉验证**：从零实现球形 Dirac–Klein–Gordon 动能平衡谐振子基自洽求解，11 个核素全部收敛（8 基准核 MAE: $B/A$ $0.026\MeV$, $r_{\mathrm{ch}}$ $0.015\fm$）；$^{304}120$ 核心梯度反转率 **RMF 42.6% vs WS 44.9%** 高度一致，且 RMF NL3 预测 **$Z=120$ 壳隙 ($2.18\MeV$) > $Z=114$ ($1.61\MeV$)**。
+4. **完整二维 $(\beta_2,\beta_3)$ 势能面与 Dijkstra 最小作用量 WKB 积分**：满足严格变分不等式 $S_{\mathrm{WKB}}^{\mathrm{2D}} \le S_{\mathrm{WKB}}^{\mathrm{1D}}$；超临界 $^{310}126$ 在八极偏转下势垒 $0.54\to 0.50\MeV$、作用量 $0.14\to 0.00$（$\log_{10}T_{1/2}^{\mathrm{sf}}:-20.29\to -20.36\,\mathrm{s}$）。
+
+---
+
 ## 3. 数值验证与跨工具交叉校核
 
 ### 3.1 Woods–Saxon 径向求解与闭式势垒公式检验
@@ -110,12 +137,21 @@ $$U(\beta^2) = -\frac{a}{2}\beta^2 - S\left(1 - \frac{\beta^2}{\beta_s^2}\right)
 
 ---
 
-## 4. 结论
+## 3.3 探索性机器学习建模（**仅供辅助参考，不作为稳定岛证明依据**）
 
-本文通过“**Lean 4 形式化证明 + Woods–Saxon 数值求解 + Geant4 蒙特卡洛校核**”的三重验证链条，在无需任何拟合或硬编码的前提下得到三个核心结论：
-1. **幻数与竞争子壳的严格数学起源**：在强自旋-轨道耦合下，入侵态迁移唯一导出经典与超重幻数序列 `[2, 8, 20, 28, 50, 82, 126, 184, 258]`，且翻转充要条件 $\hbar\omega < C(N+1)$ 保证了重核壳结构的持续重组。
-2. **稳定岛存在性与有限终止的精确相变律**：超临界区（$x>1$）的稳定岛存在当且仅当 $\kappa = 4S/(a\beta_s^2) > 1$，势垒服从精确闭式 $B_f = S(1 - 1/\kappa)^2$；一旦壳修正有界而库仑刚度随 $Z$ 增长，周期表必然在有限 $Z$ 处终止。
-3. **平坦稳定岛的机制解释**：质子中心凹陷导致质子-中子密度分布失配，由 Lagrange/Cauchy–Schwarz 不等式严格压低相干重叠，从而把预期的双幻尖峰“拉平”为约 5 MeV 的平坦平台（与 2026 年 MDC-RMF 计算结果一致）。
+基于本机 Geant4 11.3.2 自带核数据包（`ABLA3.3/mass2020.dat` 3,555 个核素、`frldm.dat` 5,476 个球形壳修正、`defo.dat` 8,983 个形变、`RadioactiveDecay6.1.2/` 2,538 个不稳定核素）运行的 [nuclide_ml_pipeline.py](file:///Users/blackfruithouse/Documents/稳定岛问题/ml_analysis/nuclide_ml_pipeline.py)（配图 [ml_geant4_nuclide_analysis.png](file:///Users/blackfruithouse/Documents/稳定岛问题/ml_analysis/figures/ml_geant4_nuclide_analysis.png)）表明：
+- **随机插值 vs. 严格超重外推 ($Z\ge 104$)**：结合能残差上 `HistGBT` 5 折 CV 达 $R^2=0.9987$（$\mathrm{RMSE}=0.490\MeV$），但在 $Z\ge 104$ 外推（188 个核素）上所有模型 $R^2<0$，线性 `Ridge` 反而最佳（`3.392 MeV`）；半衰期上 `HistGBT` 外推严重过拟合（`RMSE=3.833 dec`, $R^2=-4.207$），`MLP` 最佳（`2.282 dec`）。
+- **反先验偏差消融**：移除特征中预置的 `(114, 184)` 幻数先验后，两类树模型超重外推误差反而降低（`HistGBT`: `3.833 → 3.171`；`RandomForest`: `2.747 → 2.416`），`298Fl` 预测从 `+3.27` 回落至 `+0.87 / +0.93 dec`。**明确声明：以上机器学习结果仅作探索性参考，不能替代自洽核物理计算或形式化证明。**
+
+---
+
+## 4. 核心主张的三层严格区分（避免混淆证明与有效模型推断）
+
+| 证据层级 | 内容 | 验证状态 / 局限 |
+| --- | --- | --- |
+| **第一层：严格数学证明**（Lean 4.37.1, 72 定理） | 自旋-轨道代数、闭式幻数 `{2..258}`、入侵翻转充要条件 $\hbar\omega<C(N+1)$、Bohr–Wheeler 判据、四次 Strutinsky 势垒 $B_f=(4S-a\beta_s^2)^2/(16S)$、有限 $Z_{\max}$、Lagrange 重叠不等式、横向柔度降垒、Racah 配对、$P_{\mathrm{CN}}$ 单调性、RMF $V-S$/$M^*$ 界及四阶段合成主定理 | **零 `sorry`、零自定义公理**（严格以所声明的有效哈密顿量为前提） |
+| **第二层：数值收敛支持** | ① $^{304}120$ 核心气泡反转（自洽 NL3 RMF **42.6%** vs WS Univ-1987 **44.9%**）；② NL3 8 基准核 $B/A$ MAE `0.026 MeV`、$r_{\mathrm{ch}}$ MAE `0.015 fm`；③ 统一势垒 $^{304}120$ `5.08 MeV`、$^{310}126$ `0.54 MeV`（2D `0.50 MeV`）；④ Geant4 复现 LBNL $^{50}\mathrm{Ti}+{}^{244}\mathrm{Pu}$ 能损及 `93.6%` $\alpha$ 效率 | 收敛实测：WS 网格误差 `<0.002 MeV`（但 Strutinsky $S$ 随 $r_{\max}$ 有连续谱漂移）；RMF $N_{\mathrm{sh}}=12\to 16$ $B/A$ 漂移 `<0.015%`；2D WKB $B_{\mathrm{2D}}$ 漂移 `<0.24%` |
+| **第三层：尚未验证 / 模型局限** | ① $(c_{\mathrm{mis}}, c_{\mathrm{core}})$ 的定量数值；② 绝对自发裂变半衰期；③ 全三维自洽形变 RMF 势垒；④ 微观 HFB 集体惯量与 TDHF/DNS 准裂变截面；⑤ Geant4 低能 $Z=120$ 硅阻止本领 | 参数拟合冲突查明系 **辛普森悖论**：$r(\delta_{\mathrm{mis}}, I)=+0.948$；控制 $I=(N-Z)/A$ 后（模型 M3，无量纲 $S/\hbar\omega_0$，无强行约束）$c_{\mathrm{mis}}=+91.62\pm 92.40$（$1\sigma=[-0.78,+184.01]$，$2\sigma=[-93.17,+276.41]$，$z=+0.99$，在 $1\sigma$ 即跨零）；按统一 $\MeV$ 口径超重样本外 RMSE：M1 `9.43`, M2 `5.58`, M3 `11.06`, M4 `1.30`, M5 `1.06 MeV`（$0.173$ in $S/\hbar\omega_0$）；Geant4 `option4` 对 $^{296}120$ 存在 `+3.47 MeV` 非守恒伪影 |
 
 ---
 

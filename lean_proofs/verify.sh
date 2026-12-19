@@ -9,7 +9,7 @@ lean --version
 lake --version
 
 echo "=== Checking for forbidden 'sorry' / custom 'axiom' declarations ==="
-if grep -rnE '^\s*(axiom|unsafe|implemented_by)\b|:\=\s*(sorry|admit)\b|\bby\s+(sorry|admit)\b' IslandOfStability.lean BarrierPhaseTransition.lean; then
+if grep -rnE '^\s*(axiom|unsafe|implemented_by)\b|:\=\s*(sorry|admit)\b|\bby\s+(sorry|admit)\b' IslandOfStability.lean BarrierPhaseTransition.lean ExtendedSuperheavy.lean CausalChain.lean; then
   echo "ERROR: Found forbidden declaration!"
   exit 1
 fi

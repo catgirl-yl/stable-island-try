@@ -1,0 +1,118 @@
+[
+  {
+    "nucleus": "208Pb",
+    "Z": 82,
+    "N": 126,
+    "fissility_x": 0.67879,
+    "a_stiff_MeV": -154.02,
+    "overlap_O_pn": 0.97068,
+    "mismatch_1_minus_O2": 0.05777,
+    "core_rev_ratio": 0.136,
+    "S_shell_MeV": 14.804,
+    "axial": {
+      "B_MDC_MeV": 38.1,
+      "beta_in": 0.0352,
+      "beta_out": 0.55,
+      "width_beta": 0.5148,
+      "S_WKB": 32.49,
+      "log10_P_sf": -28.22,
+      "log10_T_half_s": 7.56
+    },
+    "mdc_drop_1MeV": {
+      "B_MDC_MeV": 37.1,
+      "beta_in": 0.0357,
+      "beta_out": 0.55,
+      "width_beta": 0.5143,
+      "S_WKB": 32.041,
+      "log10_P_sf": -27.83,
+      "log10_T_half_s": 7.17
+    }
+  },
+  {
+    "nucleus": "298Fl",
+    "Z": 114,
+    "N": 184,
+    "fissility_x": 0.93469,
+    "a_stiff_MeV": -38.99,
+    "overlap_O_pn": 0.96594,
+    "mismatch_1_minus_O2": 0.06695,
+    "core_rev_ratio": 0.3016,
+    "S_shell_MeV": 4.485,
+    "axial": {
+      "B_MDC_MeV": 10.383,
+      "beta_in": 0.0655,
+      "beta_out": 0.55,
+      "width_beta": 0.4845,
+      "S_WKB": 16.383,
+      "log10_P_sf": -14.23,
+      "log10_T_half_s": -6.43
+    },
+    "mdc_drop_1MeV": {
+      "B_MDC_MeV": 9.383,
+      "beta_in": 0.069,
+      "beta_out": 0.55,
+      "width_beta": 0.481,
+      "S_WKB": 15.454,
+      "log10_P_sf": -13.42,
+      "log10_T_half_s": -7.24
+    }
+  },
+  {
+    "nucleus": "304_120",
+    "Z": 120,
+    "N": 184,
+    "fissility_x": 0.9938,
+    "a_stiff_MeV": -3.83,
+    "overlap_O_pn": 0.97271,
+    "mismatch_1_minus_O2": 0.05383,
+    "core_rev_ratio": 0.4485,
+    "S_shell_MeV": 4.911,
+    "axial": {
+      "B_MDC_MeV": 5.49,
+      "beta_in": 0.068,
+      "beta_out": 0.55,
+      "width_beta": 0.482,
+      "S_WKB": 13.756,
+      "log10_P_sf": -11.95,
+      "log10_T_half_s": -8.71
+    },
+    "mdc_drop_1MeV": {
+      "B_MDC_MeV": 4.49,
+      "beta_in": 0.0754,
+      "beta_out": 0.55,
+      "width_beta": 0.4746,
+      "S_WKB": 12.179,
+      "log10_P_sf": -10.58,
+      "log10_T_half_s": -10.08
+    }
+  },
+  {
+    "nucleus": "310_126",
+    "Z": 126,
+    "N": 184,
+    "fissility_x": 1.05534,
+    "a_stiff_MeV": 35.28,
+    "overlap_O_pn": 0.98106,
+    "mismatch_1_minus_O2": 0.03753,
+    "core_rev_ratio": 0.0878,
+    "S_shell_MeV": 1.77,
+    "axial": {
+      "B_MDC_MeV": 0.538,
+      "beta_in": 0.1908,
+      "beta_out": 0.2507,
+      "width_beta": 0.0599,
+      "S_WKB": 0.143,
+      "log10_P_sf": -0.37,
+      "log10_T_half_s": -20.29
+    },
+    "mdc_drop_1MeV": {
+      "B_MDC_MeV": 0.0,
+      "beta_in": 0.0,
+      "beta_out": 0.0,
+      "width_beta": 0.0,
+      "S_WKB": 0.0,
+      "log10_P_sf": -0.3,
+      "log10_T_half_s": -20.36
+    }
+  }
+]

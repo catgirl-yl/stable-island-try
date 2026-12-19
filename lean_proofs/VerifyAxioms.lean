@@ -1,5 +1,7 @@
 import IslandOfStability
 import BarrierPhaseTransition
+import ExtendedSuperheavy
+import CausalChain
 
 #print axioms IslandOfStability.eightLS_aligned
 #print axioms IslandOfStability.eightLS_antialigned
@@ -42,3 +44,37 @@ import BarrierPhaseTransition
 #print axioms BarrierPhaseTransition.lagrange_overlap_identity
 #print axioms BarrierPhaseTransition.density_mismatch_strictly_suppresses_overlap
 #print axioms BarrierPhaseTransition.density_matched_attains_max_overlap
+
+#print axioms ExtendedSuperheavy.multidim_exact_sos
+#print axioms ExtendedSuperheavy.multidim_global_lower_bound
+#print axioms ExtendedSuperheavy.triaxial_octupole_barrier_strictly_lower
+#print axioms ExtendedSuperheavy.triaxial_plus_octupole_strictly_lower
+#print axioms ExtendedSuperheavy.octupole_landau_sos
+#print axioms ExtendedSuperheavy.octupole_symmetric_phase_stable
+#print axioms ExtendedSuperheavy.octupole_pitchfork_global_min_iff
+#print axioms ExtendedSuperheavy.octupole_pitchfork_exact_minimum
+#print axioms ExtendedSuperheavy.racah_pairing_strictly_attractive
+#print axioms ExtendedSuperheavy.racah_pairing_half_filling_sos
+#print axioms ExtendedSuperheavy.pairing_odd_even_blocking_cost
+#print axioms ExtendedSuperheavy.bcs_quasiparticle_gap_lower_bound
+#print axioms ExtendedSuperheavy.dynamical_pairing_reduces_wkb_action
+#print axioms ExtendedSuperheavy.pcn_strict_unitarity_bounds
+#print axioms ExtendedSuperheavy.quasifission_suppresses_pcn
+#print axioms ExtendedSuperheavy.sigma_er_strictly_suppressed
+#print axioms ExtendedSuperheavy.entrance_coulomb_product_ordering
+#print axioms ExtendedSuperheavy.excitation_window_unique_peak
+#print axioms ExtendedSuperheavy.rmf_spin_orbit_constructive_enhancement
+#print axioms ExtendedSuperheavy.rmf_effective_mass_amplifies_so
+#print axioms ExtendedSuperheavy.rmf_bubble_gradient_sign_reversal
+#print axioms ExtendedSuperheavy.rmf_saturation_minimum_sos
+#print axioms ExtendedSuperheavy.rmf_saturation_energy_bound
+
+#print axioms CausalChain.stage1_density_suppresses_shell
+#print axioms CausalChain.stage1_matched_density_maximizes_shell
+#print axioms CausalChain.stage2_mdc_exact_decomposition
+#print axioms CausalChain.stage2_shell_to_mdc_barrier_strictly_lower
+#print axioms CausalChain.stage2_mdc_bypass_dissolves_barrier
+#print axioms CausalChain.stage2_escape_width_shrinks_with_shell
+#print axioms CausalChain.stage3_barrier_to_wkb_action_strictly_lower
+#print axioms CausalChain.stage4_action_to_tunneling_and_halflife
+#print axioms CausalChain.rmf_to_fission_tunneling_chain

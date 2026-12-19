@@ -1,0 +1,277 @@
+\clearpage
+\onecolumn
+\appendix
+{\color{natureRed}\rule{\textwidth}{1.8pt}}\vspace{4pt}
+{\sffamily\bfseries\fontsize{14}{17}\selectfont Supplementary Information: Embedded Data, Diagnostics and Audit Logs}\par
+{\sffamily\fontsize{8.5}{11}\selectfont\color{natureSlate}All numerical tables, simulation summaries, distribution quantiles, exploratory machine-learning evaluations (for reference only) and the complete Lean~4.37.1 kernel axiom audit are embedded directly below so that this manuscript is fully self-contained.}\par
+\vspace{6pt}{\color{natureRule}\rule{\textwidth}{0.5pt}}\vspace{8pt}
+\section*{Supplementary Note A: Status of Island of Stability Research (2024--2026)}
+\small
+\begin{itemize}[leftmargin=14pt,itemsep=2pt]
+\item \textbf{Consensus shoreline:} \emph{Nature Reviews Physics} (2024, \textbf{6}, 86--98; Smits \emph{et al.}) concludes that synthesis through oganesson ($Z=118$) reaches the ``shoreline'' of the island of stability—characterized by enhanced half-lives (milliseconds to potentially minutes/hours) rather than primordial stability.
+\item \textbf{LBNL $^{50}\mathrm{Ti}$ breakthrough (2024):} Gates \emph{et al.}, \emph{Phys. Rev. Lett.} \textbf{133}, 172502 (2024), produced $^{290}\mathrm{Lv}$ ($Z=116$) via $^{50}\mathrm{Ti}+{}^{244}\mathrm{Pu}$ at $E_{\mathrm{cm}}=220(3)\MeV$, $E^*=41(2)\MeV$ using a $2.1\um$ $^{\mathrm{nat}}\mathrm{Ti}$ backing ($\sim 15\MeV$ SRIM loss) and $^{244}\mathrm{Pu}$ target ($3$--$5\MeV$ loss), paving the way for $^{50}\mathrm{Ti}+{}^{249}\mathrm{Cf}/^{251}\mathrm{Cf}\to Z=120$ (predicted $3n$ cross-sections in the femtobarn range).
+\item \textbf{Global experimental landscape (2025--2026):} RIKEN pursues $Z=119$ via $^{51}\mathrm{V}+{}^{248}\mathrm{Cm}$ (GARIS-III/SRILAC); JINR (Dubna) pivots to alternative beams such as $^{54}\mathrm{Cr}$; GSI/FAIR advances fission mass spectroscopy and reported $^{257}\mathrm{Sg}$ ($T_{1/2}=12.6\,\mathrm{ms}$) in 2025.
+\item \textbf{Theoretical revision (Nov 2026):} Jiang \emph{et al.} (\texttt{arXiv:2611.09099}) computed fission barriers of 292 even--even superheavy nuclei via MDC-RMF (simultaneously including triaxial and octupole deformations), finding a \emph{flat} landscape ($\approx 5\MeV$) around $^{304}120$ where $Z=120$ and $N=184$ closures mutually suppress each other owing to distinct proton/neutron density distributions.
+\end{itemize}
+\section*{Supplementary Table B1: Woods--Saxon Superheavy Shell Gaps and Strutinsky Energies}
+\scriptsize\begin{center}\begin{tabular}{@{}llcccccccc@{}}\toprule
+Nucleus & WS Model & $\Delta Z_{114}$ & $\Delta Z_{120}$ & $\Delta Z_{126}$ & $\Delta N_{184}$ & $\delta E_{\mathrm{tot}}$ ($\MeV$) & $r_{\mathrm{rms},p/n}$ ($\fm$) & $\rho_{0,p/n}$ ($\fm^{-3}$) \\\midrule
+298Fl & Bohr-Mottelson (1969) & 1.84966 & 0.95325 & 0.50473 & 2.06003 & -9.590 & 6.247/6.491 & 0.0483/0.0946 \\
+298Fl & Universal (Cwiok 1987) & 1.54739 & 1.00674 & 0.3896 & 1.62732 & -4.485 & 6.249/6.842 & 0.0486/0.0811 \\
+298Fl & Blomqvist-Wahlborn (1960) & 1.8786 & 0.933 & 0.52924 & 2.02129 & -9.658 & 6.247/6.492 & 0.0483/0.0946 \\
+304\_120 & Bohr-Mottelson (1969) & 1.83433 & 0.96348 & 0.38359 & 2.05167 & -9.014 & 6.299/6.494 & 0.0469/0.0947 \\
+304\_120 & Universal (Cwiok 1987) & 1.65056 & 1.0075 & 0.27582 & 1.61273 & -4.911 & 6.305/6.839 & 0.0470/0.0815 \\
+304\_120 & Blomqvist-Wahlborn (1960) & 1.86303 & 0.94339 & 0.40795 & 2.0132 & -8.951 & 6.299/6.495 & 0.0469/0.0947 \\
+310\_126 & Bohr-Mottelson (1969) & 1.81962 & 0.97379 & 0.26491 & 2.04758 & -4.531 & 6.344/6.500 & 0.0578/0.0947 \\
+310\_126 & Universal (Cwiok 1987) & 1.6883 & 1.00819 & 0.1648 & 1.5737 & -1.770 & 6.356/6.840 & 0.0577/0.0817 \\
+310\_126 & Blomqvist-Wahlborn (1960) & 1.84809 & 0.95387 & 0.28913 & 2.00947 & -4.783 & 6.344/6.500 & 0.0578/0.0947 \\
+\bottomrule\end{tabular}\end{center}
+\section*{Supplementary Table B2: $^{304}120$ Spin--Orbit Coupling Scan (Univ-1987)}
+\scriptsize\begin{center}\begin{tabular}{@{}cccccc@{}}\toprule
+\texttt{so\_scale} & $\Delta Z_{114}$ ($\MeV$) & $\Delta Z_{120}$ ($\MeV$) & $\Delta Z_{126}$ ($\MeV$) & $\Delta N_{184}$ ($\MeV$) & $\delta E_{\mathrm{tot}}$ ($\MeV$) \\\midrule
+0.00 & 0.000 & 0.000 & 0.000 & 0.000 & +23.327 \\
+0.50 & 0.258 & 1.581 & 0.000 & 1.272 & -0.972 \\
+0.80 & 1.089 & 1.244 & 0.017 & 2.095 & -6.033 \\
+1.00 & 1.651 & 1.008 & 0.276 & 1.613 & -4.911 \\
+1.15 & 1.948 & 0.832 & 0.464 & 0.908 & -2.136 \\
+1.30 & 2.199 & 0.657 & 0.648 & 0.181 & +2.283 \\
+\bottomrule\end{tabular}\end{center}
+\section*{Supplementary Table B3: Liquid-Drop Fissility (Myers--Swiatecki 1966) and Reaction Kinematics (Bass 1977)}
+\scriptsize\begin{center}\begin{tabular}{@{}lcccccc@{}}\toprule
+Nucleus & $Z$ & $A$ & $E_S^{(0)}$ ($\MeV$) & $E_C^{(0)}$ ($\MeV$) & Fissility $x$ & $B_f^{\mathrm{LDM}}$ ($\MeV$) \\\midrule
+56Fe & 26 & 56 & 269.19 & 126.69 & 0.23532 & 87.625 \\
+208Pb & 82 & 208 & 599.37 & 813.69 & 0.67879 & 14.461 \\
+238U & 92 & 238 & 647.11 & 979.27 & 0.75665 & 6.789 \\
+254No & 102 & 254 & 692.76 & 1177.90 & 0.85015 & 1.697 \\
+288Fl & 114 & 288 & 746.53 & 1411.01 & 0.94504 & 0.090 \\
+294Og & 118 & 294 & 763.45 & 1501.41 & 0.98331 & 0.003 \\
+298Fl & 114 & 298 & 746.26 & 1395.05 & 0.93469 & 0.151 \\
+299\_120 & 120 & 299 & 772.06 & 1544.04 & 0.99995 & 0.000 \\
+304\_120 & 120 & 304 & 772.55 & 1535.53 & 0.99380 & 0.000 \\
+310\_126 & 126 & 310 & 796.86 & 1681.92 & 1.05534 & 0.000 \\
+\bottomrule\end{tabular}\end{center}
+\scriptsize\begin{center}\begin{tabular}{@{}lccccccc@{}}\toprule
+Reaction & $Q_{\mathrm{fus}}$ & $V_{\mathrm{Bass}}$ & $R_{\mathrm{Bass}}$ ($\fm$) & $E^*(\text{Bass})$ & $E^*_{\mathrm{tgt}}$ & $E_{\mathrm{cm}}$ / $E_{\mathrm{lab}}$ & $\beta_{\mathrm{CN}}$ \\\midrule
+48Ca+244Pu->292Fl* & -158.02 & 197.31 & 12.79 & 39.29 & 40.0 & 198.02 / 236.92 & 0.01692 \\
+50Ti+244Pu->294Lv* & -179.77 & 217.25 & 12.74 & 37.48 & 41.0 & 220.77 / 265.95 & 0.01817 \\
+50Ti+249Cf->299\_120* & -196.91 & 226.20 & 12.75 & 29.30 & 38.0 & 234.91 / 282.01 & 0.01840 \\
+\bottomrule\end{tabular}\end{center}
+\section*{Supplementary Table C: Self-Consistent Spherical NL3 RMF Results (All 11 Converged Nuclei)}
+\scriptsize\begin{center}\begin{tabular}{@{}lccccccccc@{}}\toprule
+Nucleus & Conv (it) & $B/A$ ($\MeV$) & Ref $B/A$ & $r_{\mathrm{ch}}$ ($\fm$) & Ref $r_{\mathrm{ch}}$ & $M^*/M$ & $\mathcal{O}_{pn}$ & Core rev. & $\Delta Z / \Delta N$ ($\MeV$) \\\midrule
+16O & True (68) & 8.046 & 7.98 & 2.728 & 2.70 & 0.590 & 0.9999 & 0.000 & 10.0869 / 10.4239 \\
+40Ca & True (83) & 8.544 & 8.55 & 3.470 & 3.48 & 0.482 & 0.9998 & 0.000 & 7.1837 / 7.5298 \\
+48Ca & True (99) & 8.641 & 8.67 & 3.472 & 3.48 & 0.514 & 0.9923 & 0.108 & 6.0831 / 5.0623 \\
+56Ni & True (108) & 8.611 & 8.64 & 3.713 & 3.75 & 0.543 & 0.9998 & 0.342 & 7.7932 / 8.409 \\
+90Zr & True (119) & 8.685 & 8.71 & 4.269 & 4.27 & 0.617 & 0.9974 & 0.083 & 1.6451 / 6.3702 \\
+100Sn & True (138) & 8.286 & 8.25 & 4.468 & 4.49 & 0.638 & 0.9995 & 0.178 & 7.7113 / 7.8201 \\
+132Sn & True (151) & 8.363 & 8.35 & 4.711 & 4.71 & 0.614 & 0.9899 & 0.202 & 6.1579 / 6.2052 \\
+208Pb & True (147) & 7.878 & 7.87 & 5.518 & 5.50 & 0.586 & 0.9944 & 0.100 & 3.444 / 4.6142 \\
+\midrule
+298Fl & True (207) & 7.111 & --- & 6.264 & --- & 0.610 & 0.9923 & 0.265 & 1.6123 / 1.826 \\
+304\_120 & True (188) & 7.035 & --- & 6.318 & --- & 0.617 & 0.9946 & 0.426 & 2.1815 / 1.4667 \\
+310\_126 & True (134) & 6.899 & --- & 6.366 & --- & 0.604 & 0.9972 & 0.139 & 0.5463 / 1.682 \\
+\bottomrule\end{tabular}\end{center}
+\section*{Supplementary Table D1: Unconstrained Stage-1 Calibration Models ($n=8$ Benchmarks, 3 Held-Out SHE)}
+\begin{center}\resizebox{\textwidth}{!}{\scriptsize\begin{tabular}{@{}llcccccl@{}}\toprule
+Model & Target (unit) & $R^2$ & adj. $R^2$ & LOO RMSE & OOS RMSE & OOS ($\MeV$) & Parameters (est $\pm$ SE) \\\midrule
+M1\_orig\_S & $S$ ($\MeV$) & 0.490 & 0.286 & 7.830 & 9.431 & 9.43 & S\_max=+4.18$\pm$2.80, c\_mis=-382.53$\pm$221.79, c\_core=-17.26$\pm$15.36 \\
+M2\_dimless\_S\_hw & $S/\hbar\omega_0$ & 0.420 & 0.189 & 1.074 & 0.914 & 5.58 & s\_max=+0.42$\pm$0.43, c\_mis=-54.25$\pm$33.68, c\_core=-1.88$\pm$2.33 \\
+M3\_deconf\_asym & $S/\hbar\omega_0$ & 0.657 & 0.400 & 1.043 & 1.816 & 11.06 & s\_max=+0.26$\pm$0.38, c\_mis=+91.62$\pm$92.40, c\_core=-2.57$\pm$2.05, c\_asym=+11.43$\pm$6.87 \\
+M4\_fermi\_gap\_only & $S/\hbar\omega_0$ & 0.074 & -0.080 & 0.837 & 0.212 & 1.29 & s0=+0.10$\pm$1.35, c\_gap=+0.71$\pm$1.02 \\
+M5\_gap\_plus\_density & $S/\hbar\omega_0$ & 0.492 & 0.111 & 1.190 & 0.173 & 1.06 & s0=-0.59$\pm$1.42, c\_gap=+0.87$\pm$1.16, c\_mis=-62.21$\pm$36.82, c\_core=-0.55$\pm$3.01 \\
+\bottomrule\end{tabular}}\end{center}
+\scriptsize Note: $c_{\mathrm{mis}}$ in \texttt{M1} has units $\MeV$, whereas in \texttt{M2/M3/M5} it is dimensionless ($S/\hbar\omega_0$). For \texttt{M3}, $c_{\mathrm{mis}}=+91.62\pm 92.40$ gives $1\sigma=[-0.78,+184.01]$, $2\sigma=[-93.17,+276.41]$, $z=+0.99$ (spans zero at $1\sigma$).\par
+\section*{Supplementary Table D2: Unified Canonical 1D Barriers and 2D $(\beta_2,\beta_3)$ Least-Action WKB}
+\scriptsize\begin{center}\begin{tabular}{@{}lcccccccc@{}}\toprule
+Nucleus & $S_{\mathrm{WS}}$ & $x$ & $B_{\mathrm{ax}}$ ($=$Tbl~1) & $B_{\mathrm{2D}}$ & $\max|\beta_3|$ & $S_{\mathrm{WKB}}$ (1D/2D) & $\log_{10}P_{\mathrm{sf}}$ (1D/2D) & $\log_{10}T_{1/2}^{\mathrm{sf}}$ (1D/2D) \\\midrule
+208Pb & 14.80 & 0.6788 & 21.73 & 21.62 & 0.083 & 11.67/11.67 & -10.13/-10.13 & -10.53/-10.53 \\
+298Fl & 4.49 & 0.9347 & 6.24 & 6.21 & 0.158 & 5.64/5.64 & -4.90/-4.90 & -15.76/-15.76 \\
+304\_120 & 4.91 & 0.9938 & 5.08 & 5.08 & 0.158 & 5.22/5.22 & -4.53/-4.53 & -16.13/-16.13 \\
+310\_126 & 1.77 & 1.0553 & 0.54 & 0.50 & 0.158 & 0.14/0.00 & -0.37/-0.30 & -20.29/-20.36 \\
+\bottomrule\end{tabular}\end{center}
+\section*{Supplementary Table D3: Extended Analytical Effects Quantitative Benchmarks}
+\scriptsize\begin{center}\begin{tabular}{@{}lcccc@{}}\toprule
+Entrance Channel & $Z_1 Z_2$ & $\chi_{\mathrm{eff}}$ & $V_{\mathrm{Bass}}$ ($\MeV$) & $E^*_{\mathrm{Bass}}$ ($\MeV$) \\\midrule
+48Ca+244Pu & 1880 & 190.225 & 197.305 & 39.288 \\
+50Ti+244Pu & 2068 & 208.198 & 217.250 & 37.476 \\
+50Ti+249Cf & 2156 & 216.135 & 226.201 & 29.295 \\
+\bottomrule\end{tabular}\end{center}
+\scriptsize\textbf{Companion numerical examples:} Triaxial/octupole lowering on $^{304}120$ (Univ-1987, $B_{\mathrm{ax}}=5.083\MeV$): $B=3.958\MeV$ ($g=1.5, k=1.0$) and $3.750\MeV$ ($g=2.0, k=1.5$). Seniority pairing ($1j_{15/2}$, $\Omega=8$, $G=0.25\MeV$): max condensation $-5.00\MeV$ at $p=4$, half-filling blocking cost $+1.00\MeV$. WS density-gradient reversal ($^{304}120$): core max $+0.01421\fm^{-4}$ at $r=2.917\fm$, surface min $-0.03167\fm^{-4}$ at $r=7.613\fm$ (ratio $0.4485$).\par
+\section*{Supplementary Table E: Complete 3-Way Numerical Convergence Ladders}
+\scriptsize\textbf{(a) Woods--Saxon radial grid ($^{304}120$, Univ-1987, $r_{\max}=22\fm$) and box-radius check}\\[-2pt]
+\begin{center}\begin{tabular}{@{}cccccc@{}}\toprule
+$N_{\mathrm{grid}}$ ($\Delta r$, fm) & $S$ ($\MeV$) & $\Delta Z_{114}$ & $\Delta Z_{120}$ & $\Delta N_{184}$ & Core rev. \\\midrule
+300 (0.0731) & 4.9457 & 1.6472 & 1.0024 & 1.6168 & 0.4437 \\
+500 (0.0439) & 4.9215 & 1.6495 & 1.0059 & 1.6140 & 0.4515 \\
+800 (0.0275) & 4.9131 & 1.6503 & 1.0071 & 1.6130 & 0.4485 \\
+1100 (0.0200) & 4.9106 & 1.6506 & 1.0075 & 1.6127 & 0.4485 \\
+1600 (0.0137) & 4.9091 & 1.6507 & 1.0077 & 1.6126 & 0.4495 \\
+2200 (0.0100) & 4.9085 & 1.6508 & 1.0078 & 1.6125 & 0.4456 \\
+\midrule
+Box $r_{\max}=18\fm$ (900) & 4.4698 & --- & 1.0075 & 1.6127 & --- \\
+Box $r_{\max}=22\fm$ (1100) & 4.9106 & --- & 1.0075 & 1.6127 & --- \\
+Box $r_{\max}=26\fm$ (1300) & 5.3721 & --- & 1.0075 & 1.6127 & --- \\
+\bottomrule\end{tabular}\end{center}
+\scriptsize\textbf{(b) Self-consistent NL3 RMF ($^{304}120$) and (c) 2D Dijkstra WKB grid ladders}\\[-2pt]
+\begin{center}\begin{tabular}{@{}ccccccc@{}}\toprule
+($N_{\mathrm{sh}}, N_g, R_{\max}$) & Conv & $B/A$ & $r_{\mathrm{ch}}$ & $\Delta Z_{120}$ & $\Delta N_{184}$ & Core rev. \\\midrule
+(10, 400, 17) & False & 8.7820 & 8.2581 & None & None & 0.3657 \\
+(12, 520, 18) & True & 7.0357 & 6.3162 & 2.082 & 1.5082 & 0.4019 \\
+(14, 640, 18) & True & 7.0352 & 6.3154 & 2.1503 & 1.4687 & 0.4116 \\
+(16, 760, 19) & True & 7.0345 & 6.3182 & 2.181 & 1.4646 & 0.4260 \\
+\bottomrule\end{tabular}\end{center}
+\begin{center}\begin{tabular}{@{}ccccccc@{}}\toprule
+2D Grid & $^{304}120$ $B_{\mathrm{2D}}$ & $^{304}120$ $S_{\mathrm{1D}}$ & $^{304}120$ $S_{\mathrm{2D}}$ & $^{310}126$ $B_{\mathrm{2D}}$ & $^{310}126$ $S_{\mathrm{1D}}$ & $^{310}126$ $S_{\mathrm{2D}}$ \\\midrule
+41x29 & 5.078 & 5.211 & 5.211 & 0.492 & 0.137 & 0.000 \\
+61x41 & 5.070 & 5.120 & 5.120 & 0.495 & 0.141 & 0.000 \\
+91x61 & 5.080 & 5.247 & 5.247 & 0.499 & 0.143 & 0.000 \\
+121x81 & 5.078 & 5.216 & 5.216 & 0.499 & 0.143 & 0.000 \\
+161x107 & 5.082 & 5.287 & 5.287 & 0.500 & 0.143 & 0.000 \\
+\bottomrule\end{tabular}\end{center}
+\section*{Supplementary Table F: Geant4 11.3.2 Simulation Results and Distribution Quantiles}
+\scriptsize\textbf{(a) Heavy-ion beam transport and energy-loss summary}\\[-2pt]
+\begin{center}\resizebox{\textwidth}{!}{\scriptsize\begin{tabular}{@{}lccccccccc@{}}\toprule
+System & $N_{\mathrm{surv}}/N_{\mathrm{tot}}$ & $E_0$ & $\Delta E_{\mathrm{Ti}}$ ($\MeV$) & $E_{\mathrm{mid}}$ ($\MeV$) & $\Delta E_{\mathrm{tgt}}$ ($\MeV$) & $E_{\mathrm{exit}}$ / $E_{\mathrm{He}}$ & $E_{\mathrm{cm}}$ ($\MeV$) & $E^*$ ($\MeV$) & $\theta_{\mathrm{exit}}$ (deg) \\\midrule
+$^{50}\mathrm{Ti}+{}^{244}\mathrm{PuO}_2$ & 3000/3000 & 285.0 & 15.526$\pm$0.423 & 266.943$\pm$0.456 & 5.063 & 264.411 / 264.396 & 221.596$\pm$0.378 & 41.826$\pm$0.378 & 0.218$\pm$0.141 \\
+$^{50}\mathrm{Ti}+{}^{249}\mathrm{Cf}_2\mathrm{O}_3$ & 3000/3000 & 300.0 & 15.106$\pm$0.426 & 282.534$\pm$0.462 & 4.718 & 280.176 / 280.162 & 235.343$\pm$0.385 & 38.433$\pm$0.385 & 0.205$\pm$0.131 \\
+\bottomrule\end{tabular}}\end{center}
+\scriptsize\textbf{(b) Recoil implantation, $\alpha$-detection efficiency and calibration summary}\par\smallskip
+\begin{center}\resizebox{\textwidth}{!}{\scriptsize\begin{tabular}{@{}lcl@{}}\toprule
+Channel & Events & Measured observables (mean $\pm$ s.d. or fraction) \\\midrule
+$^{296}120$ recoil in Si & 3000/3000 stopped & depth $5.969\pm0.761\um$, lateral $25.138\um$, $E_{\mathrm{init}}=44.81\pm4.59\MeV$, $E_{\mathrm{dep}}=48.28\MeV$ (bias $+3.47\MeV$, flagged artefact) \\
+$11.4\MeV$ $\alpha$ in DSSD+box & 20000 & full peak 52.78\% ($11.400\pm0.001\MeV$), box recon. 40.81\%, total 93.59\%, missed 6.41\% \\
+$^{241}\mathrm{Am}$ calibration & 5000 (1230 in peak) & $5.3$--$5.6\MeV$ peak mean $5.5768\pm0.022\MeV$ \\
+\bottomrule\end{tabular}}\end{center}
+\scriptsize\textbf{(c) Embedded event-level distribution quantiles (min, $p_5$, median $p_{50}$, $p_{95}$, max)}\\[-2pt]
+\begin{center}\begin{tabular}{@{}lccccc@{}}\toprule
+Simulated observable (unit, $N$) & Min & $p_5$ & $p_{50}$ & $p_{95}$ & Max \\\midrule
+$^{50}\mathrm{Ti}+{}^{244}\mathrm{PuO}_2$: $E_{\mathrm{mid}}$ ($\MeV$, 3{,}000) & 265.372 & 266.190 & 266.957 & 267.683 & 268.503 \\
+$^{50}\mathrm{Ti}+{}^{244}\mathrm{PuO}_2$: $E_{\mathrm{after\,He}}$ ($\MeV$, 3{,}000) & 262.726 & 263.607 & 264.413 & 265.194 & 265.810 \\
+$^{50}\mathrm{Ti}+{}^{244}\mathrm{PuO}_2$: $\theta_{\mathrm{exit}}$ (deg, 3{,}000) & 0.002 & 0.052 & 0.198 & 0.443 & 2.375 \\
+$^{50}\mathrm{Ti}+{}^{249}\mathrm{Cf}_2\mathrm{O}_3$: $E_{\mathrm{mid}}$ ($\MeV$, 3{,}000) & 280.935 & 281.782 & 282.531 & 283.310 & 284.278 \\
+$^{50}\mathrm{Ti}+{}^{249}\mathrm{Cf}_2\mathrm{O}_3$: $E_{\mathrm{after\,He}}$ ($\MeV$, 3{,}000) & 278.407 & 279.355 & 280.164 & 280.974 & 282.013 \\
+$^{50}\mathrm{Ti}+{}^{249}\mathrm{Cf}_2\mathrm{O}_3$: $\theta_{\mathrm{exit}}$ (deg, 3{,}000) & 0.002 & 0.053 & 0.186 & 0.399 & 3.413 \\
+$^{296}120$ recoil: depth ($\um$, 3{,}000) & 3.818 & 4.354 & 6.231 & 6.826 & 9.179 \\
+$^{296}120$ recoil: lateral ($\um$, 3{,}000) & 0.694 & 6.461 & 23.482 & 48.602 & 82.834 \\
+$^{296}120$ recoil: $E_{\mathrm{init}}$ ($\MeV$, 3{,}000) & 31.498 & 37.483 & 44.728 & 52.357 & 62.698 \\
+$^{296}120$ recoil: $E_{\mathrm{dep,Si}}$ ($\MeV$, 3{,}000) & 34.581 & 37.171 & 50.382 & 54.048 & 68.718 \\
+$11.4\MeV$ $\alpha$: $E_{\mathrm{sum}}$ ($\MeV$, 20{,}000) & 0.000 & 0.480 & 11.400 & 11.400 & 11.400 \\
+$^{241}\mathrm{Am}$ calib.: $E_{\mathrm{dssd}}$ ($\MeV$, 5{,}000) & 0.760 & 0.919 & 5.578 & 5.638 & 5.640 \\
+\bottomrule\end{tabular}\end{center}
+\section*{Supplementary Table G: Exploratory Machine-Learning Analysis (For Reference Only)}
+\scriptsize\emph{Disclaimer: all machine-learning metrics and predictions below are strictly exploratory and provided \textbf{for reference only}; they are \textbf{not} used as evidence for any magic number or island of stability.} Data sources (bundled within Geant4~11.3.2): AME2020 atomic masses ($N=3,555$), FRLDM spherical shell corrections ($N=5,476$; Pearson $r=+0.6017$ against $B_{\mathrm{AME2020}}-B_{\mathrm{LDM}}$ over $N=3,159$ overlapping nuclides), ground-state deformation table ($N=8,983$), and radioactive decay evaluation database ($N=2,538$ unstable nuclides).\par
+\scriptsize\textbf{G1. Full interpolation (5-fold CV) vs.\ strict superheavy extrapolation ($Z\le 103\to Z\ge 104$) metrics}\\[-2pt]
+\begin{center}\begin{tabular}{@{}llcccccc@{}}\toprule
+Task (split) & Model & CV5 MAE & CV5 RMSE & CV5 $R^2$ & SHE MAE & SHE RMSE & SHE $R^2$ \\\midrule
+Task 1: $\Delta B$ ($\MeV$; 3,274/188) & \texttt{Ridge} & 1.3517 & 1.7345 & 0.9839 & 2.9744 & 3.3923 & -0.4149 \\
+ & \texttt{RandomForest} & 0.5472 & 0.7244 & 0.9972 & 3.1968 & 3.7067 & -0.6894 \\
+ & \texttt{HistGBT} & 0.3634 & 0.4901 & 0.9987 & 3.2313 & 3.7714 & -0.7489 \\
+ & \texttt{MLP} & 0.5499 & 0.7614 & 0.9969 & 3.6678 & 4.4970 & -1.4865 \\
+\midrule
+Task 2a: $\log_{10}T_{1/2}$ (dec; 2,443/95) & \texttt{Ridge} & 2.0536 & 3.3467 & 0.2049 & 2.1965 & 2.6705 & -1.5268 \\
+ & \texttt{RandomForest} & 0.9803 & 2.0960 & 0.6881 & 2.3719 & 2.7465 & -1.6728 \\
+ & \texttt{HistGBT} & 1.0970 & 2.0824 & 0.6922 & 3.1729 & 3.8335 & -4.2069 \\
+ & \texttt{MLP} & 1.2710 & 2.1556 & 0.6702 & 1.9393 & 2.2815 & -0.8444 \\
+\bottomrule\end{tabular}\end{center}
+\scriptsize\textbf{G2. Dominant decay-mode classification (Task 2b) and Top-10 \texttt{HistGBT} permutation feature importances}\par\smallskip
+\scriptsize Task 2b classes ($N=2,538$): Alpha: 522, BetaMinus: 1,137, EC/B+: 879. \texttt{HistGBT} 5-fold CV accuracy $= 94.64\%$, macro-F1 $= 0.9348$; $Z\ge 104$ extrapolation accuracy $= 98.95\%$ ($n=95$, reflecting $\alpha$-decay class dominance).\par
+\begin{center}\begin{tabular}{@{}clccl@{}}\toprule
+Rank & Task 1 feature ($\Delta B$) & Importance & Task 2a feature ($\log_{10}T_{1/2}$) & Importance \\\midrule
+1 & \texttt{fissility\_x} & 1.68520 & \texttt{I=(N-Z)/A} & 0.93782 \\
+2 & \texttt{I=(N-Z)/A} & 0.01870 & \texttt{fissility\_x} & 0.57824 \\
+3 & \texttt{|I|} & 0.01511 & \texttt{|I|} & 0.40420 \\
+4 & \texttt{Z\textasciicircum{}2/A\textasciicircum{}1/3} & 0.01312 & \texttt{N} & 0.22109 \\
+5 & \texttt{dist\_magic\_N} & 0.00735 & \texttt{pairing\_ind} & 0.09538 \\
+6 & \texttt{pairing\_ind} & 0.00481 & \texttt{Z\textasciicircum{}2/A\textasciicircum{}1/3} & 0.09496 \\
+7 & \texttt{Z} & 0.00343 & \texttt{beta4} & 0.05656 \\
+8 & \texttt{dist\_magic\_sum} & 0.00277 & \texttt{Z} & 0.05094 \\
+9 & \texttt{N} & 0.00186 & \texttt{dist\_magic\_sum} & 0.04927 \\
+10 & \texttt{|beta2|} & 0.00179 & \texttt{dist\_magic\_N} & 0.03294 \\
+\bottomrule\end{tabular}\end{center}
+\scriptsize\textbf{G3. Exploratory superheavy $\log_{10}(T_{1/2}/\mathrm{s})$ predictions: with vs.\ without $(114,184)$ magic-distance prior (for reference only)}\par\smallskip
+\begin{center}\resizebox{\textwidth}{!}{\scriptsize\begin{tabular}{@{}lcccccc@{}}\toprule
+Nucleus $(Z,N)$ & With prior (mean$\pm$s.d.) & \texttt{HistGBT} (no prior) & \texttt{RF} (no prior) & Ablation model & SHE RMSE (with $\to$ no) & SHE $R^2$ (with $\to$ no) \\\midrule
+298Fl (114,184) & $+3.27\pm1.06$ & +0.87 & +0.93 & \texttt{HistGBT} & 3.833 $\to$ 3.171 & -4.207 $\to$ -2.563 \\
+289Fl (exp 2.4s) (114,175) & $-0.10\pm0.46$ & +0.22 & +0.35 & \texttt{RandomForest} & 2.747 $\to$ 2.416 & -1.673 $\to$ -1.069 \\
+294Og (118,176) & $-2.58\pm1.08$ & -1.79 & -1.64 & \texttt{HistGBT} MAE & 3.173 $\to$ 2.579 & --- \\
+299\_120 (120,179) & $-3.17\pm1.85$ & --- & --- & \texttt{RF} MAE & 2.372 $\to$ 2.040 & --- \\
+304\_120 (120,184) & $-2.87\pm2.79$ & -1.08 & -0.24 &  &  &  \\
+\bottomrule\end{tabular}}\end{center}
+\section*{Supplementary Note H: Complete Lean 4.37.1 Kernel Axiom Audit (72/72 Theorems)}
+\fontsize{6.2}{7.2}\selectfont\begin{verbatim}
+'IslandOfStability.eightLS_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.eightLS_antialigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.spin_orbit_splitting_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.spin_orbit_gap_strictly_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.degeneracy_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.spin_orbit_center_of_gravity_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.hoSubshellSum_eq_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.hoCumulative_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.ho_magic_numbers' does not depend on any axioms
+'IslandOfStability.soEffectiveShellSize_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.magicSeq_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.magicSeq_step_eq_effective_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.exact_classical_and_superheavy_magic_numbers' does not depend on any axioms
+'IslandOfStability.proton_subshell_Z114' does not depend on any axioms
+'IslandOfStability.proton_subshell_Z120' does not depend on any axioms
+'IslandOfStability.proton_subshell_Z126' does not depend on any axioms
+'IslandOfStability.proton_subshell_Z164' does not depend on any axioms
+'IslandOfStability.remaining_Z164_to_184' does not depend on any axioms
+'IslandOfStability.intruder_inversion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.intruder_persists_to_higher_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.bohr_wheeler_instability_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.bohr_wheeler_no_macroscopic_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.periodic_table_macroscopic_termination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.island_of_stability_barrier_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.barrier_strictly_monotone_in_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.mutual_suppression_lowers_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.no_peak_when_suppression_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IslandOfStability.wkb_action_sq_strictly_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.delta_from_zero_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.exact_sos_peak_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.barrier_global_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.barrier_peak_attained_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.island_phase_strict_well' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.saddle_strictly_inside_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.dissolved_phase_no_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.barrier_strictly_monotone_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.finite_termination_with_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.lagrange_overlap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BarrierPhaseTransition.density_mismatch_strictly_suppresses_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BarrierPhaseTransition.density_matched_attains_max_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.multidim_exact_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.multidim_global_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.triaxial_octupole_barrier_strictly_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.triaxial_plus_octupole_strictly_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.octupole_landau_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.octupole_symmetric_phase_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.octupole_pitchfork_global_min_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.octupole_pitchfork_exact_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.racah_pairing_strictly_attractive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.racah_pairing_half_filling_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.pairing_odd_even_blocking_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.bcs_quasiparticle_gap_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.dynamical_pairing_reduces_wkb_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.pcn_strict_unitarity_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.quasifission_suppresses_pcn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.sigma_er_strictly_suppressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.entrance_coulomb_product_ordering' does not depend on any axioms
+'ExtendedSuperheavy.excitation_window_unique_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.rmf_spin_orbit_constructive_enhancement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.rmf_effective_mass_amplifies_so' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.rmf_bubble_gradient_sign_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.rmf_saturation_minimum_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedSuperheavy.rmf_saturation_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalChain.stage1_density_suppresses_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalChain.stage1_matched_density_maximizes_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalChain.stage2_mdc_exact_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalChain.stage2_shell_to_mdc_barrier_strictly_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalChain.stage2_mdc_bypass_dissolves_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalChain.stage2_escape_width_shrinks_with_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalChain.stage3_barrier_to_wkb_action_strictly_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CausalChain.stage4_action_to_tunneling_and_halflife' does not depend on any axioms
+'CausalChain.rmf_to_fission_tunneling_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+\end{verbatim}
