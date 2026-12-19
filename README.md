@@ -1,3 +1,5 @@
+> ⚠️ Warning: This repo did not verified by human, so there might be mistakes !
+
 # Island of Stability — Publication & Reproducibility Bundle (`dist-pub`)
 
 Self-contained archive of the *Nature*-style manuscript, **Lean 4.37.1** machine-verified proofs (40 theorems, 0 `sorry`, 0 custom axioms), **Woods–Saxon + Strutinsky** numerical Schrödinger solver, and **Geant4 11.3.2** Monte Carlo simulation.
