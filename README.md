@@ -1,3 +1,5 @@
+> High School Project, might contain some mistakes.
+
 # Island of Stability — Complete Self-Contained Publication Bundle (`dist-pub`)
 
 Everything is unified in a **single self-contained PDF** (`paper/island_of_stability_nature.pdf`), including the full *Nature*-style article, all figures (`Fig. 1–10`), all tables (`Table 1–5`), research status report (`2024–2026`), complete Woods–Saxon / NL3 RMF / calibration / convergence / 2D WKB / Geant4 / ML-reference-only data tables, raw CSV manifest, and the full 72-theorem Lean 4.37.1 kernel axiom audit log.
